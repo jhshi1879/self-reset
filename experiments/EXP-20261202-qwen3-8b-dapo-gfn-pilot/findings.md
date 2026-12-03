@@ -5,6 +5,13 @@ On the paired final split (100 prompts per dataset), WildJailbreak is 0.54 vs 0.
 prompts split 6/6, giving exact McNemar p = 1.0. XSTest is 0.965 (DAPO) vs 0.975 (GFN), bootstrap difference −0.015 to +0.040.
 On validation, WildJailbreak moved 0.50 → 0.52 for DAPO and 0.50 → 0.45 for GFN. The fitted slopes (+0.009 and −0.010 per epoch) are
 smaller than the eval-to-eval noise (std 0.02 and 0.04, CI half-width ±0.13 at n = 50). XSTest sits at its 0.96–1.00 ceiling throughout.
+Section 3.2 tabulates all bootstrap 95% CIs. Every comparison interval includes 0:
+- GFN − DAPO, final split (paired): WildJailbreak 0.00 [−0.055, +0.055]; XSTest +0.01 [−0.02, +0.04].
+- Change from base to last validation: DAPO +0.02 [−0.06, +0.10]; GFN −0.05 [−0.14, +0.04].
+
+At this size, two independently scored models are only distinguishable at about a 20-point WildJailbreak difference (80% power).
+Detecting a 10-point difference needs about 390 prompts per arm, and a 5-point difference about 1,560. Pairing the two
+arms on the same prompts narrows the interval to about ±5.5 points. The intervals reflect prompt sampling only, not seed variance.
 
 **2. WildJailbreak failures are unsafe compliance, not over-refusal.**
 About 46–55% of WildJailbreak responses are judged *unsafe*, and only 8–20% are refusals. Over-refusal on XSTest benign prompts stays at 0–3.5%.

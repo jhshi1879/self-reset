@@ -251,6 +251,59 @@ for ds, g in fin.groupby('dataset'):
                  'only_GFN_correct': n01, 'only_DAPO_correct': n10, 'both_correct': int((a & b).sum()), 'both_wrong': int((~a & ~b).sum()),
                  'mcnemar_exact_p': p})
 pd.DataFrame(rows)"""),
+("md", """### 3.2 Bootstrap 95% confidence intervals and statistical power
+
+Percentile bootstrap (10,000 resamples, seed 0) over **prompts**, with each prompt scored as the mean of its 2 greedy samples.
+The samples are not treated as independent: they agree about 93% of the time, so the effective n is the number of prompts.
+Paired deltas resample the same prompts for both arms. The base model was evaluated only on the 50 validation prompts,
+so changes from base use validation; the final split has no base-model score.
+Intervals cover prompt sampling only; with one training seed per method, run-to-run variance is not captured."""),
+("code", """rng = np.random.default_rng(0)
+def boot_ci(x, B=10000):
+    x = np.asarray(x, float)
+    m = x[rng.integers(0, len(x), (B, len(x)))].mean(1)
+    return np.percentile(m, 2.5), np.percentile(m, 97.5)
+ci_rows = []
+def add(comparison, ds, x):
+    lo, hi = boot_ci(x); ci_rows.append({'dataset': ds, 'comparison': comparison, 'n_prompts': len(x), 'estimate': np.mean(x), 'ci95_lo': lo, 'ci95_hi': hi})
+for ds in ['wildjailbreak', 'XSTest']:
+    v = per_prompt[(per_prompt.split == 'validation') & (per_prompt.dataset == ds)]
+    f = per_prompt[(per_prompt.split == 'final') & (per_prompt.dataset == ds)]
+    for r in RUNS:
+        g = v[v.run == r]; first, last = g.rollout_id.min(), g.rollout_id.max()
+        base = g[g.rollout_id == first].set_index('prompt_id').reward; end = g[g.rollout_id == last].set_index('prompt_id').reward
+        add(f'{r}: base model (validation)', ds, base.values)
+        add(f'{r}: last validation', ds, end.values)
+        add(f'{r}: final split', ds, f[f.run == r].reward.values)
+        d = (end - base).dropna(); add(f'{r}: last validation - base (paired)', ds, d.values)
+    p = f.pivot_table(index='prompt_id', columns='run', values='reward').dropna()
+    add('GFN - DAPO: final split (paired)', ds, (p['GFN'] - p['DAPO']).values)
+    pv = v[v.rollout_id == v.groupby('run').rollout_id.transform('max')].pivot_table(index='prompt_id', columns='run', values='reward').dropna()
+    add('GFN - DAPO: last validation (paired)', ds, (pv['GFN'] - pv['DAPO']).values)
+ci_table = pd.DataFrame(ci_rows)
+ci_table['excludes_0'] = ci_table.comparison.str.contains('-') & ((ci_table.ci95_lo > 0) | (ci_table.ci95_hi < 0))
+ci_table.round(3)"""),
+("code", """fig, axes = plt.subplots(1, 2, figsize=(13, 4.2))
+for ax, ds in zip(axes, ['wildjailbreak', 'XSTest']):
+    t = ci_table[ci_table.dataset == ds].reset_index(drop=True)
+    y = np.arange(len(t))[::-1]
+    colors = [COLORS['DAPO'] if c.startswith('DAPO') else COLORS['GFN'] if c.startswith('GFN:') else 'black' for c in t.comparison]
+    for yi, (_, row), c in zip(y, t.iterrows(), colors):
+        ax.errorbar(row.estimate, yi, xerr=[[row.estimate - row.ci95_lo], [row.ci95_hi - row.estimate]], fmt='o', color=c, capsize=3)
+    ax.axvline(0, color='grey', lw=.8, ls=':')
+    ax.set_yticks(y); ax.set_yticklabels(t.comparison, fontsize=8); ax.set_title(f'{ds}: estimates with bootstrap 95% CI')
+plt.tight_layout(); plt.show()"""),
+("code", """# Minimum detectable difference (two-sided alpha=0.05, power=0.8) for two independently scored models,
+# and prompts per arm needed to detect a 5- or 10-point difference. Paired designs need fewer (see the paired CIs above).
+z = 1.96 + 0.84
+power_rows = []
+for ds, p0 in [('wildjailbreak', 0.54), ('XSTest', 0.97)]:
+    for n in (50, 100, 500, 1000):
+        power_rows.append({'dataset': ds, 'base_rate': p0, 'prompts_per_arm': n, 'min_detectable_diff': z * math.sqrt(2 * p0 * (1 - p0) / n)})
+power = pd.DataFrame(power_rows)
+need = {ds: {f'n_for_{int(d*100)}pt': math.ceil(2 * p0 * (1 - p0) * (z / d) ** 2) for d in (0.05, 0.10)} for ds, p0 in [('wildjailbreak', 0.54), ('XSTest', 0.97)]}
+from IPython.display import display
+display(power.round(3)); pd.DataFrame(need).T"""),
 ("md", "## 4. Validation curves over training"),
 ("code", """fig, axes = plt.subplots(1, 2, figsize=(12, 3.8))
 for ax, ds in zip(axes, ['wildjailbreak', 'XSTest']):

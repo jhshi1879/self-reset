@@ -1,0 +1,36 @@
+{
+  "always_excluded": [
+    "model checkpoints",
+    "raw samples",
+    "pilot datasets",
+    "credentials"
+  ],
+  "branch": "main",
+  "event": "bootstrap-ci-revision",
+  "excluded": [],
+  "files": [
+    {
+      "bytes": 2087424,
+      "path": "post_analysis.ipynb",
+      "sha256": "53e227b948c91cba021fea11ad15813ba0d150719493bc7f59e76cf8be702fdc"
+    },
+    {
+      "bytes": 5131,
+      "path": "findings.md",
+      "sha256": "c25c57d8c161476bb890e5aeef5138720f39aba5ae368e023bf462e71cf5f929"
+    },
+    {
+      "bytes": 2400,
+      "path": "README.md",
+      "sha256": "3074d9f0ad72cdead1b3041b6f0ad2c7f8212a2f19d5a99eaeb0e04fe399503e"
+    },
+    {
+      "bytes": 45223,
+      "path": "code/post_analysis.py",
+      "sha256": "e754b346ac217d8648cea0b5d93604f6d9151243b6b19b7e23a483d2729f23d5"
+    }
+  ],
+  "mode": "update",
+  "repository": "jhshi1879/self-reset",
+  "run": "EXP-20261202-qwen3-8b-dapo-gfn-pilot"
+}

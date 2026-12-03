@@ -4,6 +4,7 @@ This folder compares two completed three-epoch safety fine-tuning runs of **Qwen
 
 - **`post_analysis.ipynb`** is the executed notebook. It covers:
   - Evaluation scores with confidence intervals, and a paired McNemar test on the final split.
+  - Section 3.2 adds bootstrap 95% CIs for base, last-validation and final scores, paired base→trained and GFN−DAPO deltas, and a power/minimum-detectable-difference table.
   - A safety-versus-refusal breakdown, plus prompts that flipped between correct and incorrect.
   - Loss, gradient and KL curves by update and by epoch.
   - Train rollout reward, including the unbiased DAPO reward reconstructed from dynamic-sampling drop counts.
