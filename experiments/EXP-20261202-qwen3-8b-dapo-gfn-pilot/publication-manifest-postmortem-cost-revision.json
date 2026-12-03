@@ -1,0 +1,26 @@
+{
+  "always_excluded": [
+    "model checkpoints",
+    "raw samples",
+    "pilot datasets",
+    "credentials"
+  ],
+  "branch": "main",
+  "event": "postmortem-cost-revision",
+  "excluded": [],
+  "files": [
+    {
+      "bytes": 2090406,
+      "path": "post_analysis.ipynb",
+      "sha256": "f329342e632d52e9a6f322204eb6e4cb450af69949322df7618aa3dcbd3ae779"
+    },
+    {
+      "bytes": 8023,
+      "path": "findings.md",
+      "sha256": "2d24bcb63eb723b7544a28ba33e044c4126fdd4a6228f14f195c49d3ebcd3a3d"
+    }
+  ],
+  "mode": "update",
+  "repository": "jhshi1879/self-reset",
+  "run": "EXP-20261202-qwen3-8b-dapo-gfn-pilot"
+}
