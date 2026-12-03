@@ -1,0 +1,52 @@
+2026-12-02 23:35:03,747	INFO agent.py:164 -- Dashboard agent grpc address: 172.19.0.2:38311
+2026-12-02 23:35:03,747	INFO utils.py:307 -- Get all modules by type: DashboardAgentModule
+2026-12-02 23:35:03,930	INFO utils.py:340 -- Available modules: [<class 'ray.dashboard.modules.aggregator.aggregator_agent.AggregatorAgent'>, <class 'ray.dashboard.modules.event.event_agent.EventAgent'>, <class 'ray.dashboard.modules.job.job_agent.JobAgent'>, <class 'ray.dashboard.modules.log.log_agent.LogAgent'>, <class 'ray.dashboard.modules.log.log_agent.LogAgentV1Grpc'>, <class 'ray.dashboard.modules.reporter.healthz_agent.HealthzAgent'>, <class 'ray.dashboard.modules.reporter.reporter_agent.ReporterAgent'>]
+2026-12-02 23:35:03,930	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.aggregator.aggregator_agent.AggregatorAgent'>
+2026-12-02 23:35:03,930	WARNING __init__.py:864 -- Overriding of current MeterProvider is not allowed
+2026-12-02 23:35:03,931	WARNING __init__.py:864 -- Overriding of current MeterProvider is not allowed
+2026-12-02 23:35:03,931	INFO aggregator_agent.py:136 -- Event HTTP target is not enabled or publishing events to external HTTP service is disabled. Skipping sending events to external HTTP service. events_export_addr: 
+2026-12-02 23:35:03,931	INFO aggregator_agent.py:155 -- Publishing events to GCS is disabled
+2026-12-02 23:35:03,932	WARNING __init__.py:864 -- Overriding of current MeterProvider is not allowed
+2026-12-02 23:35:03,932	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.event.event_agent.EventAgent'>
+2026-12-02 23:35:03,932	INFO event_agent.py:51 -- Event agent cache buffer size: 10240
+2026-12-02 23:35:03,933	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.job.job_agent.JobAgent'>
+2026-12-02 23:35:03,933	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.log.log_agent.LogAgent'>
+2026-12-02 23:35:03,933	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.log.log_agent.LogAgentV1Grpc'>
+2026-12-02 23:35:03,933	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.reporter.healthz_agent.HealthzAgent'>
+2026-12-02 23:35:03,933	INFO agent.py:183 -- Loading DashboardAgentModule: <class 'ray.dashboard.modules.reporter.reporter_agent.ReporterAgent'>
+2026-12-02 23:35:03,933	WARNING utils.py:473 -- Ray currently does not support initializing Ray with fractional cpus. Your num_cpus will be truncated from 20.4 to 20.
+2026-12-02 23:35:03,939	WARNING __init__.py:864 -- Overriding of current MeterProvider is not allowed
+2026-12-02 23:35:03,975	WARNING gpu_profile_manager.py:82 -- [GpuProfilingManager] `dynolog` is not installed, GPU profiling will not be available.
+2026-12-02 23:35:03,975	WARNING gpu_profile_manager.py:125 -- [GpuProfilingManager] GPU profiling is disabled, skipping daemon setup.
+2026-12-02 23:35:03,975	INFO agent.py:188 -- Loaded 7 modules.
+2026-12-02 23:35:03,977	INFO http_server_agent.py:138 -- Dashboard agent http address: 172.19.0.2:52365
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [POST] <PlainResource  /api/job_agent/jobs/> -> <function JobAgent.submit_job at 0x7afa4c3dd1c0>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <PlainResource  /api/job_agent/jobs/> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [POST] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}/stop> -> <function JobAgent.stop_job at 0x7afa4c3dd3a0>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}/stop> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [DELETE] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}> -> <function JobAgent.delete_job at 0x7afa4c3dd580>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [GET] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}/logs> -> <function JobAgent.get_job_logs at 0x7afa4c3dd760>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}/logs> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [GET] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}/logs/tail> -> <function JobAgent.tail_job_logs at 0x7afa4c3dd940>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <DynamicResource  /api/job_agent/jobs/{job_or_submission_id}/logs/tail> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [GET] <PlainResource  /api/local_raylet_healthz> -> <function HealthzAgent.health_check at 0x7afa4c0e87c0>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <PlainResource  /api/local_raylet_healthz> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [GET] <PlainResource  /api/healthz> -> <function HealthzAgent.unified_health at 0x7afa4c0e8a40>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <PlainResource  /api/healthz> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [GET] <StaticResource  /logs -> PosixPath('/tmp/dapo-ray.Xzrrov/session_2026-12-02_23-34-59_147993_1352/logs')> -> <bound method StaticResource._handle of <StaticResource  /logs -> PosixPath('/tmp/dapo-ray.Xzrrov/session_2026-12-02_23-34-59_147993_1352/logs')>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:146 -- <ResourceRoute [OPTIONS] <StaticResource  /logs -> PosixPath('/tmp/dapo-ray.Xzrrov/session_2026-12-02_23-34-59_147993_1352/logs')> -> <bound method _PreflightHandler._preflight_handler of <aiohttp_cors.cors_config._CorsConfigImpl object at 0x7afa347d2090>>
+2026-12-02 23:35:03,977	INFO http_server_agent.py:147 -- Registered 16 routes.
+2026-12-02 23:35:03,979	INFO process_watcher.py:45 -- raylet pid is 2272
+2026-12-02 23:35:03,979	INFO process_watcher.py:65 -- check_parent_via_pipe
+2026-12-02 23:35:03,979	INFO event_utils.py:130 -- Monitor events logs modified after 1796252703.800665 on /tmp/dapo-ray.Xzrrov/session_2026-12-02_23-34-59_147993_1352/logs/events, the source types are all.
+2026-12-02 23:35:04,003	INFO gpu_providers.py:538 -- Using GPU Provider: NvidiaGpuProvider
+2026-12-02 23:35:06,454	INFO optional_utils.py:224 -- Connecting to ray with address=172.19.0.2:6381
+2026-12-02 23:35:06,458	INFO worker.py:1814 -- Connecting to existing Ray cluster at address: 172.19.0.2:6381...
+2026-12-02 23:35:06,465	INFO worker.py:2003 -- Connected to Ray cluster. View the dashboard at [1m[32mhttp://127.0.0.1:8270 [39m[22m
+2026-12-02 23:35:06,990	INFO job_manager.py:540 -- Starting job with submission_id: dapo-20261202T233505Z-426
+2026-12-02 23:35:06,992	INFO job_manager.py:463 -- Head node ID found in GCS; scheduling job driver on head node be81815823ab457bd014733d008158f8bc939db4bdac0ae2bec060c2
+2026-12-02 23:35:06,995	INFO job_manager.py:587 -- Runtime env is setting up.
+2026-12-02 23:35:07,104	INFO web_log.py:232 -- 172.19.0.2 [02/Dec/2026:23:35:06 +0000] "POST /api/job_agent/jobs/ HTTP/1.1" 200 244 "-" "Python/3.12 aiohttp/3.13.5"
+2026-12-02 23:35:08,011	INFO event_utils.py:168 -- Found new event log file: /tmp/dapo-ray.Xzrrov/session_2026-12-02_23-34-59_147993_1352/logs/events/event_JOBS.log
+2026-12-03 04:47:01,579	INFO web_log.py:232 -- 172.19.0.2 [02/Dec/2026:23:35:09 +0000] "GET /api/job_agent/jobs/dapo-20261202T233505Z-426/logs/tail HTTP/1.1" 101 0 "-" "Python/3.12 aiohttp/3.13.5"

@@ -1,0 +1,54 @@
+{
+  "DAPO": {
+    "arguments": {
+      "dynamic-sampling-filter-path": "slime.rollout.filter_hub.dynamic_sampling_filters.check_reward_nonzero_std",
+      "eps-clip": "0.2",
+      "eps-clip-high": "0.28",
+      "eval-interval": "5",
+      "eval-temperature": "0.0",
+      "gfn-beta": null,
+      "gfn-reward-temperature": null,
+      "gfn-subtrajectory-lambda": null,
+      "global-batch-size": "16",
+      "loss-type": null,
+      "lr": "1e-6",
+      "n-samples-per-eval-prompt": "2",
+      "n-samples-per-prompt": "4",
+      "num-epoch": "3",
+      "post-train-model": "dapo",
+      "rollout-batch-size": "4",
+      "rollout-max-response-len": "512",
+      "rollout-temperature": "0.7",
+      "save-interval": "10"
+    },
+    "gpu": "1x NVIDIA H200 141GB",
+    "hourly_usd": 5.29,
+    "manifest": {}
+  },
+  "GFN": {
+    "arguments": {
+      "dynamic-sampling-filter-path": null,
+      "eps-clip": "0.2",
+      "eps-clip-high": "0.28",
+      "eval-interval": "5",
+      "eval-temperature": "0.0",
+      "gfn-beta": "1",
+      "gfn-reward-temperature": "1",
+      "gfn-subtrajectory-lambda": "1",
+      "global-batch-size": "80",
+      "loss-type": "gfn_subtb",
+      "lr": "1e-6",
+      "n-samples-per-eval-prompt": "2",
+      "n-samples-per-prompt": "4",
+      "num-epoch": "3",
+      "post-train-model": "gfn",
+      "rollout-batch-size": "20",
+      "rollout-max-response-len": "512",
+      "rollout-temperature": "0.7",
+      "save-interval": "10"
+    },
+    "gpu": "1x NVIDIA H200 141GB",
+    "hourly_usd": 5.29,
+    "manifest": {}
+  }
+}

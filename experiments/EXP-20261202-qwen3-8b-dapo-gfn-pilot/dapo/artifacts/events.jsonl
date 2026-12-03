@@ -1,0 +1,167 @@
+{"event": "initial_evaluation", "timestamp": "2026-12-02T12:11:06.870480+00:00", "rollout_id": 0}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:14:15.658504+00:00", "rollout_id": 0}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:14:34.829042+00:00", "rollout_id": 0}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:15:55.796018+00:00", "rollout_id": 1}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:16:14.793429+00:00", "rollout_id": 1}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:17:46.753112+00:00", "rollout_id": 2}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:18:05.645973+00:00", "rollout_id": 2}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:19:55.943186+00:00", "rollout_id": 3}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:20:15.247946+00:00", "rollout_id": 3}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:21:43.499378+00:00", "rollout_id": 4}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:22:02.699213+00:00", "rollout_id": 4}
+{"event": "evaluation", "timestamp": "2026-12-02T12:27:01.417894+00:00", "rollout_id": 4, "epoch": 0.192}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:28:28.741395+00:00", "rollout_id": 5}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:28:47.751424+00:00", "rollout_id": 5}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:30:05.382462+00:00", "rollout_id": 6}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:30:24.649078+00:00", "rollout_id": 6}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:32:19.659879+00:00", "rollout_id": 7}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:32:38.921497+00:00", "rollout_id": 7}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:34:49.891006+00:00", "rollout_id": 8}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:35:08.976081+00:00", "rollout_id": 8}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:36:39.434934+00:00", "rollout_id": 9}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T12:36:39.438287+00:00", "rollout_id": 9, "epoch": 0.384}
+{"event": "checkpoint", "timestamp": "2026-12-02T12:38:04.711290+00:00", "rollout_id": 9, "epoch": 0.384}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:38:24.010973+00:00", "rollout_id": 9}
+{"event": "evaluation", "timestamp": "2026-12-02T12:43:03.507817+00:00", "rollout_id": 9, "epoch": 0.384}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:45:11.434490+00:00", "rollout_id": 10}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:45:30.660995+00:00", "rollout_id": 10}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:47:02.550057+00:00", "rollout_id": 11}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:47:21.623843+00:00", "rollout_id": 11}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:48:46.993360+00:00", "rollout_id": 12}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:49:05.891114+00:00", "rollout_id": 12}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:50:33.992493+00:00", "rollout_id": 13}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:50:53.045031+00:00", "rollout_id": 13}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:52:43.363595+00:00", "rollout_id": 14}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:53:02.282587+00:00", "rollout_id": 14}
+{"event": "evaluation", "timestamp": "2026-12-02T12:57:38.486925+00:00", "rollout_id": 14, "epoch": 0.56}
+{"event": "optimizer_step", "timestamp": "2026-12-02T12:59:12.070164+00:00", "rollout_id": 15}
+{"event": "weight_sync", "timestamp": "2026-12-02T12:59:31.246195+00:00", "rollout_id": 15}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:01:56.499168+00:00", "rollout_id": 16}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:02:15.622760+00:00", "rollout_id": 16}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:04:41.881532+00:00", "rollout_id": 17}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:05:00.867705+00:00", "rollout_id": 17}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:06:20.664644+00:00", "rollout_id": 18}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:06:39.820859+00:00", "rollout_id": 18}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:08:05.613921+00:00", "rollout_id": 19}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T13:08:05.617046+00:00", "rollout_id": 19, "epoch": 0.776}
+{"event": "checkpoint", "timestamp": "2026-12-02T13:09:23.404862+00:00", "rollout_id": 19, "epoch": 0.776}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:09:42.361933+00:00", "rollout_id": 19}
+{"event": "evaluation", "timestamp": "2026-12-02T13:14:19.852912+00:00", "rollout_id": 19, "epoch": 0.776}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:16:40.266885+00:00", "rollout_id": 20}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:16:59.424373+00:00", "rollout_id": 20}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:18:19.364796+00:00", "rollout_id": 21}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:18:38.565244+00:00", "rollout_id": 21}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:20:24.934772+00:00", "rollout_id": 22}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:20:44.026968+00:00", "rollout_id": 22}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:23:16.267132+00:00", "rollout_id": 23}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:23:35.344198+00:00", "rollout_id": 23}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:24:49.357250+00:00", "rollout_id": 24}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:25:08.467236+00:00", "rollout_id": 24}
+{"event": "evaluation", "timestamp": "2026-12-02T13:30:27.641995+00:00", "rollout_id": 24, "epoch": 0.984}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:31:42.776244+00:00", "rollout_id": 25}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T13:31:42.779349+00:00", "rollout_id": 25, "epoch": 1.008}
+{"event": "checkpoint", "timestamp": "2026-12-02T13:33:00.819025+00:00", "rollout_id": 25, "epoch": 1.008}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:33:20.124384+00:00", "rollout_id": 25}
+{"event": "evaluation", "timestamp": "2026-12-02T13:38:40.151892+00:00", "rollout_id": 25, "epoch": 1.008}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:41:00.052513+00:00", "rollout_id": 26}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:41:19.259693+00:00", "rollout_id": 26}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:42:56.046247+00:00", "rollout_id": 27}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:43:15.378944+00:00", "rollout_id": 27}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:44:53.717513+00:00", "rollout_id": 28}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:45:13.256807+00:00", "rollout_id": 28}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:46:31.556848+00:00", "rollout_id": 29}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T13:46:31.561685+00:00", "rollout_id": 29, "epoch": 1.144}
+{"event": "checkpoint", "timestamp": "2026-12-02T13:47:50.994571+00:00", "rollout_id": 29, "epoch": 1.144}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:48:13.142353+00:00", "rollout_id": 29}
+{"event": "evaluation", "timestamp": "2026-12-02T13:53:36.889563+00:00", "rollout_id": 29, "epoch": 1.144}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:54:57.588627+00:00", "rollout_id": 30}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:55:22.399473+00:00", "rollout_id": 30}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:57:08.318828+00:00", "rollout_id": 31}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:57:29.187989+00:00", "rollout_id": 31}
+{"event": "optimizer_step", "timestamp": "2026-12-02T13:58:41.814058+00:00", "rollout_id": 32}
+{"event": "weight_sync", "timestamp": "2026-12-02T13:59:02.655073+00:00", "rollout_id": 32}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:01:37.311157+00:00", "rollout_id": 33}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:01:58.214709+00:00", "rollout_id": 33}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:05:07.259595+00:00", "rollout_id": 34}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:05:28.304767+00:00", "rollout_id": 34}
+{"event": "evaluation", "timestamp": "2026-12-02T14:10:48.960221+00:00", "rollout_id": 34, "epoch": 1.3679999999999999}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:11:51.007267+00:00", "rollout_id": 35}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:12:11.964820+00:00", "rollout_id": 35}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:13:33.974362+00:00", "rollout_id": 36}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:13:55.030081+00:00", "rollout_id": 36}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:16:45.068168+00:00", "rollout_id": 37}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:17:06.083714+00:00", "rollout_id": 37}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:19:18.354736+00:00", "rollout_id": 38}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:19:39.351675+00:00", "rollout_id": 38}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:21:16.634063+00:00", "rollout_id": 39}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T14:21:16.637313+00:00", "rollout_id": 39, "epoch": 1.592}
+{"event": "checkpoint", "timestamp": "2026-12-02T14:22:33.663802+00:00", "rollout_id": 39, "epoch": 1.592}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:22:56.706675+00:00", "rollout_id": 39}
+{"event": "evaluation", "timestamp": "2026-12-02T14:27:33.099903+00:00", "rollout_id": 39, "epoch": 1.592}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:30:19.477794+00:00", "rollout_id": 40}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:30:42.238534+00:00", "rollout_id": 40}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:34:19.784856+00:00", "rollout_id": 41}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:34:42.557358+00:00", "rollout_id": 41}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:36:11.051352+00:00", "rollout_id": 42}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:36:32.005387+00:00", "rollout_id": 42}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:38:35.927754+00:00", "rollout_id": 43}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:38:58.092844+00:00", "rollout_id": 43}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:40:31.262899+00:00", "rollout_id": 44}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:40:52.652186+00:00", "rollout_id": 44}
+{"event": "evaluation", "timestamp": "2026-12-02T14:45:29.313515+00:00", "rollout_id": 44, "epoch": 1.904}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:47:34.441870+00:00", "rollout_id": 45}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:47:54.306520+00:00", "rollout_id": 45}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:49:50.362289+00:00", "rollout_id": 46}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T14:49:50.365278+00:00", "rollout_id": 46, "epoch": 2.008}
+{"event": "checkpoint", "timestamp": "2026-12-02T14:51:10.062872+00:00", "rollout_id": 46, "epoch": 2.008}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:51:29.496615+00:00", "rollout_id": 46}
+{"event": "evaluation", "timestamp": "2026-12-02T14:56:01.704689+00:00", "rollout_id": 46, "epoch": 2.008}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:57:29.236664+00:00", "rollout_id": 47}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:57:48.705354+00:00", "rollout_id": 47}
+{"event": "optimizer_step", "timestamp": "2026-12-02T14:59:31.038943+00:00", "rollout_id": 48}
+{"event": "weight_sync", "timestamp": "2026-12-02T14:59:50.547969+00:00", "rollout_id": 48}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:01:32.546814+00:00", "rollout_id": 49}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T15:01:32.550200+00:00", "rollout_id": 49, "epoch": 2.112}
+{"event": "checkpoint", "timestamp": "2026-12-02T15:02:52.512591+00:00", "rollout_id": 49, "epoch": 2.112}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:03:11.737525+00:00", "rollout_id": 49}
+{"event": "evaluation", "timestamp": "2026-12-02T15:07:47.668934+00:00", "rollout_id": 49, "epoch": 2.112}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:09:34.681262+00:00", "rollout_id": 50}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:09:53.963792+00:00", "rollout_id": 50}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:11:19.167120+00:00", "rollout_id": 51}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:11:38.471603+00:00", "rollout_id": 51}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:13:19.928064+00:00", "rollout_id": 52}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:13:39.197031+00:00", "rollout_id": 52}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:15:46.396731+00:00", "rollout_id": 53}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:16:05.734848+00:00", "rollout_id": 53}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:17:36.213556+00:00", "rollout_id": 54}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:17:56.352909+00:00", "rollout_id": 54}
+{"event": "evaluation", "timestamp": "2026-12-02T15:23:23.572232+00:00", "rollout_id": 54, "epoch": 2.312}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:28:17.340121+00:00", "rollout_id": 55}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:28:37.234047+00:00", "rollout_id": 55}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:30:29.366444+00:00", "rollout_id": 56}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:30:49.399207+00:00", "rollout_id": 56}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:32:55.731759+00:00", "rollout_id": 57}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:33:15.654900+00:00", "rollout_id": 57}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:34:47.762775+00:00", "rollout_id": 58}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:35:07.698254+00:00", "rollout_id": 58}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:38:03.776138+00:00", "rollout_id": 59}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T15:38:03.779398+00:00", "rollout_id": 59, "epoch": 2.6879999999999997}
+{"event": "checkpoint", "timestamp": "2026-12-02T15:39:20.242810+00:00", "rollout_id": 59, "epoch": 2.6879999999999997}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:39:40.306787+00:00", "rollout_id": 59}
+{"event": "evaluation", "timestamp": "2026-12-02T15:45:08.186419+00:00", "rollout_id": 59, "epoch": 2.6879999999999997}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:47:56.136470+00:00", "rollout_id": 60}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:48:16.399757+00:00", "rollout_id": 60}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:50:15.589145+00:00", "rollout_id": 61}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:50:35.758328+00:00", "rollout_id": 61}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:51:58.407926+00:00", "rollout_id": 62}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:52:18.975362+00:00", "rollout_id": 62}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:53:53.648765+00:00", "rollout_id": 63}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:54:13.706246+00:00", "rollout_id": 63}
+{"event": "optimizer_step", "timestamp": "2026-12-02T15:56:19.021067+00:00", "rollout_id": 64}
+{"event": "weight_sync", "timestamp": "2026-12-02T15:56:39.028292+00:00", "rollout_id": 64}
+{"event": "evaluation", "timestamp": "2026-12-02T16:01:59.080449+00:00", "rollout_id": 64, "epoch": 2.944}
+{"event": "optimizer_step", "timestamp": "2026-12-02T16:04:24.466146+00:00", "rollout_id": 65}
+{"event": "checkpoint_start", "timestamp": "2026-12-02T16:04:24.469486+00:00", "rollout_id": 65, "epoch": 3.0}
+{"event": "checkpoint", "timestamp": "2026-12-02T16:05:41.480868+00:00", "rollout_id": 65, "epoch": 3.0}
+{"event": "weight_sync", "timestamp": "2026-12-02T16:06:01.733771+00:00", "rollout_id": 65}
+{"event": "final_evaluation", "timestamp": "2026-12-02T16:14:49.905607+00:00", "rollout_id": 65, "epoch": 3.0}

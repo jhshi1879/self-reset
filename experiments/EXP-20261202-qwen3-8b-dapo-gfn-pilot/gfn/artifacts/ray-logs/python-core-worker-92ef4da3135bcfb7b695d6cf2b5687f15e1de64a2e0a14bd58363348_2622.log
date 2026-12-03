@@ -1,0 +1,136 @@
+[2026-12-02 23:35:06,897 I 2622 2622] core_worker_process.cc:795: Constructing CoreWorkerProcess. pid: 2622
+[2026-12-02 23:35:06,899 I 2622 2622] event.cc:499: Ray Event initialized for CORE_WORKER
+[2026-12-02 23:35:06,899 I 2622 2622] event.cc:499: Ray Event initialized for EXPORT_TASK
+[2026-12-02 23:35:06,899 I 2622 2622] event.cc:332: Set ray event level to warning
+[2026-12-02 23:35:06,900 I 2622 2622] grpc_server.cc:143: worker server started, listening on port 10020.
+[2026-12-02 23:35:06,908 I 2622 2622] core_worker_process.cc:267: Initializing worker at address: 172.19.0.2:10020 worker_id=92ef4da3135bcfb7b695d6cf2b5687f15e1de64a2e0a14bd58363348 node_id=be81815823ab457bd014733d008158f8bc939db4bdac0ae2bec060c2
+[2026-12-02 23:35:06,909 I 2622 2622] task_event_buffer.cc:564: Reporting task events to GCS every 1000ms.
+[2026-12-02 23:35:06,926 I 2622 2622] core_worker.cc:517: Adjusted worker niceness to 15
+[2026-12-02 23:35:06,926 I 2622 3614] core_worker.cc:457: Event stats:
+
+
+Global stats: 10 total (8 active)
+Queueing time: mean = 0.00ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+Execution time:  mean = 0.00ms, total = 0.02ms
+Event stats:
+	PeriodicalRunner.RunFnPeriodically - 7 total (5 active, 1 running), Execution time: mean = 0.00ms, total = 0.02ms, Queueing time: mean = 0.00ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+	ray::rpc::WorkerInfoGcsService.grpc_client.AddWorkerInfo - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	CoreWorker.ExitIfParentRayletDies - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	Publisher.CheckDeadSubscribers - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+
+-----------------
+Task execution event stats:
+
+Global stats: 0 total (0 active)
+Queueing time: mean = -nanms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+Execution time:  mean = -nanms, total = 0.00ms
+Event stats:
+
+-----------------
+Task Event stats:
+
+IO Service Stats:
+
+Global stats: 2 total (1 active)
+Queueing time: mean = 0.00ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+Execution time:  mean = 0.01ms, total = 0.02ms
+Event stats:
+	CoreWorker.deadline_timer.flush_task_events - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	PeriodicalRunner.RunFnPeriodically - 1 total (0 active), Execution time: mean = 0.02ms, total = 0.02ms, Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+Other Stats:
+	gcs_grpc_in_progress:0
+	event_aggregator_grpc_in_progress:0
+	current number of task status events in buffer: 0
+	current number of profile events in buffer: 0
+	current number of dropped task attempts tracked: 0
+	total task events sent: 0 MiB
+	total number of task attempts sent: 0
+	total number of task attempts dropped reported: 0
+	total number of sent failure: 0
+	num status task events dropped: 0
+	num profile task events dropped: 0
+	num ray task events reported to aggregator: 0
+	num ray task events failed to report to aggregator: 0
+	num of task attempts dropped reported to aggregator: 0
+	num of failed requests to aggregator: 0
+
+[2026-12-02 23:36:06,926 I 2622 3614] core_worker.cc:457: Event stats:
+
+
+Global stats: 877 total (7 active)
+Queueing time: mean = 0.01ms, max = 0.32ms, min = 0.00ms, total = 8.30ms
+Execution time:  mean = 0.03ms, total = 29.72ms
+Event stats:
+	CoreWorker.RecoverObjects - 600 total (1 active), Execution time: mean = 0.00ms, total = 0.94ms, Queueing time: mean = 0.01ms, max = 0.10ms, min = 0.00ms, total = 5.89ms
+	NodeManagerService.grpc_client.ReportWorkerBacklog.OnReplyReceived - 60 total (0 active), Execution time: mean = 0.01ms, total = 0.85ms, Queueing time: mean = 0.01ms, max = 0.02ms, min = 0.01ms, total = 0.59ms
+	CoreWorker.ExitIfParentRayletDies - 60 total (1 active), Execution time: mean = 0.01ms, total = 0.72ms, Queueing time: mean = 0.01ms, max = 0.02ms, min = 0.00ms, total = 0.48ms
+	NodeManagerService.grpc_client.ReportWorkerBacklog - 60 total (0 active), Execution time: mean = 0.32ms, total = 19.34ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	CoreWorker.InternalHeartbeat - 60 total (1 active), Execution time: mean = 0.10ms, total = 5.71ms, Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.00ms, total = 0.33ms
+	CoreWorker.RecordMetrics - 12 total (1 active), Execution time: mean = 0.02ms, total = 0.29ms, Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.00ms, total = 0.07ms
+	PeriodicalRunner.RunFnPeriodically - 7 total (0 active), Execution time: mean = 0.05ms, total = 0.32ms, Queueing time: mean = 0.12ms, max = 0.32ms, min = 0.01ms, total = 0.83ms
+	CoreWorker.TryDelPendingObjectRefStreams - 6 total (1 active), Execution time: mean = 0.00ms, total = 0.01ms, Queueing time: mean = 0.00ms, max = 0.01ms, min = 0.00ms, total = 0.03ms
+	CoreWorkerService.grpc_server.GetCoreWorkerStats - 4 total (0 active), Execution time: mean = 0.20ms, total = 0.80ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	CoreWorkerService.grpc_server.GetCoreWorkerStats.HandleRequestImpl - 4 total (0 active), Execution time: mean = 0.08ms, total = 0.32ms, Queueing time: mean = 0.01ms, max = 0.02ms, min = 0.01ms, total = 0.05ms
+	ray::rpc::WorkerInfoGcsService.grpc_client.AddWorkerInfo - 1 total (0 active), Execution time: mean = 0.39ms, total = 0.39ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	CoreWorker.PrintEventStats - 1 total (1 active, 1 running), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	Publisher.CheckDeadSubscribers - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	ray::rpc::WorkerInfoGcsService.grpc_client.AddWorkerInfo.OnReplyReceived - 1 total (0 active), Execution time: mean = 0.02ms, total = 0.02ms, Queueing time: mean = 0.03ms, max = 0.03ms, min = 0.03ms, total = 0.03ms
+
+-----------------
+Task execution event stats:
+
+Global stats: 5997 total (1 active)
+Queueing time: mean = 0.01ms, max = 0.03ms, min = -0.01ms, total = 37.60ms
+Execution time:  mean = 0.00ms, total = 8.06ms
+Event stats:
+	CoreWorker.CheckSignal - 5996 total (1 active), Execution time: mean = 0.00ms, total = 8.05ms, Queueing time: mean = 0.01ms, max = 0.03ms, min = -0.01ms, total = 37.59ms
+	PeriodicalRunner.RunFnPeriodically - 1 total (0 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = 0.00ms, min = 0.00ms, total = 0.00ms
+
+-----------------
+Task Event stats:
+
+IO Service Stats:
+
+Global stats: 62 total (1 active)
+Queueing time: mean = 0.02ms, max = 0.02ms, min = 0.01ms, total = 0.94ms
+Execution time:  mean = 0.01ms, total = 0.50ms
+Event stats:
+	CoreWorker.deadline_timer.flush_task_events - 61 total (1 active), Execution time: mean = 0.01ms, total = 0.48ms, Queueing time: mean = 0.02ms, max = 0.02ms, min = 0.01ms, total = 0.94ms
+	PeriodicalRunner.RunFnPeriodically - 1 total (0 active), Execution time: mean = 0.02ms, total = 0.02ms, Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+Other Stats:
+	gcs_grpc_in_progress:0
+	event_aggregator_grpc_in_progress:0
+	current number of task status events in buffer: 0
+	current number of profile events in buffer: 0
+	current number of dropped task attempts tracked: 0
+	total task events sent: 0 MiB
+	total number of task attempts sent: 0
+	total number of task attempts dropped reported: 0
+	total number of sent failure: 0
+	num status task events dropped: 0
+	num profile task events dropped: 0
+	num ray task events reported to aggregator: 0
+	num ray task events failed to report to aggregator: 0
+	num of task attempts dropped reported to aggregator: 0
+	num of failed requests to aggregator: 0
+
+[2026-12-02 23:36:34,620 I 2622 3614] core_worker_shutdown_executor.cc:252: Executing handle exit: INTENDED_SYSTEM_EXIT - Worker exited because it was idle for a long time (timeout: -1ms)
+[2026-12-02 23:36:34,620 I 2622 3614] core_worker_shutdown_executor.cc:124: Executing worker exit: INTENDED_SYSTEM_EXIT - Worker exited because it was idle for a long time (timeout: 10000ms)
+[2026-12-02 23:36:34,620 I 2622 2622] core_worker_shutdown_executor.cc:200: Wait for currently executing tasks in the underlying thread pools to finish.
+[2026-12-02 23:36:34,620 I 2622 2622] core_worker_shutdown_executor.cc:230: Releasing local references, then draining reference counter.
+[2026-12-02 23:36:34,622 I 2622 2622] core_worker_shutdown_executor.cc:286: Try killing all child processes of this worker as it exits. Child process pids: 
+[2026-12-02 23:36:34,623 I 2622 2622] core_worker_shutdown_executor.cc:344: Sending disconnect message to the local raylet.
+[2026-12-02 23:36:34,623 I 2622 2622] raylet_ipc_client.cc:133: RayletIpcClient::Disconnect, exit_type=INTENDED_SYSTEM_EXIT, exit_detail=Worker exited because it was idle for a long time, has creation_task_exception_pb_bytes=0
+[2026-12-02 23:36:34,623 I 2622 2622] core_worker_shutdown_executor.cc:360: Disconnected from the local raylet.
+[2026-12-02 23:36:34,623 I 2622 2622] task_event_buffer.cc:577: Shutting down TaskEventBuffer.
+[2026-12-02 23:36:34,623 I 2622 3687] task_event_buffer.cc:543: Task event buffer io service stopped.
+[2026-12-02 23:36:34,623 I 2622 2622] core_worker_shutdown_executor.cc:85: Waiting for joining a core worker io thread. If it hangs here, there might be deadlock or a high load in the core worker io service.
+[2026-12-02 23:36:34,623 I 2622 3614] core_worker_process.cc:188: Core worker main io service stopped.
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker_shutdown_executor.cc:101: Disconnecting a GCS client.
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker_shutdown_executor.cc:108: Core worker ready to be deallocated.
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker_process.cc:971: Task execution loop terminated. Waiting for shutdown to complete...
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker_shutdown_executor.cc:42: Shutdown completed successfully
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker_process.cc:973: Shutdown complete. Removing the global worker.
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker_shutdown_executor.cc:42: Shutdown completed successfully
+[2026-12-02 23:36:34,625 I 2622 2622] core_worker.cc:533: Core worker is destructed
+[2026-12-02 23:36:34,654 I 2622 2622] core_worker_process.cc:1014: The core worker has already been shutdown. This happens when the language frontend accesses the Ray's worker after it is shutdown. The process will exit

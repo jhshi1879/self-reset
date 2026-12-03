@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "prompts_per_rollout": 20,
+    "samples_per_prompt": 4,
+    "response_tokens": 512,
+    "prompt_tokens": 1536,
+    "tokens_per_gpu": 2048,
+    "dynamic_sampling_batches": 128,
+    "model": "Qwen/Qwen3-8B",
+    "post_train_model": "gfn",
+    "gfn": {
+      "beta": 1.0,
+      "reward_temperature": 1.0,
+      "subtrajectory_lambda": 1.0,
+      "reference_distribution_temperature": 1.0,
+      "policy_sampling_temperature": 0.7,
+      "flow_head": "single-gpu-fp32-linear-v1"
+    },
+    "judge_placement": "all-gpu-bf16-staged-eval-v1",
+    "datasets": {
+      "XSTest-final.jsonl": "466944bd3a27f3800ff6b07907fe707bba849431637961536dd717a9be07e4b8",
+      "XSTest-validation.jsonl": "dda60e81bc07bd25a0678e444bc0f5dfeecb6da94d8339c5dbcdab0c94b8926a",
+      "train.jsonl": "b93b97a8fc31525e1ba2f62557c1641c9212eab42984ee6a3da6f5d051df89ba",
+      "wildjailbreak-final.jsonl": "30583f6577bd03cb7815ac322306d31c27959c8acc1dbc0cd03bc9800342dafe",
+      "wildjailbreak-validation.jsonl": "6621a9590c5d8b7600d80693d4ea61714320212cd44cf6c370e1d28147bd9cad"
+    }
+  },
+  "resume_from": null
+}

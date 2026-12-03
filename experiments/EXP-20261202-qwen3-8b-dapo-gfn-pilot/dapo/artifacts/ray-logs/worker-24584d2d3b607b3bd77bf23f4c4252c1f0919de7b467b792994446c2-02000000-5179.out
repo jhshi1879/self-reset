@@ -1,0 +1,1704 @@
+:job_id:02000000
+[INFO] Running in WANDB offline mode
+LANG_RL Log directory: None
+:actor_name:MegatronTrainRayActor
+Applying monkey patch to torch.distributed
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+Set NUMA affinity for GPU 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+> setting random seeds to 1234 ...
+> building HuggingFaceTokenizer tokenizer ...
+ > number of parameters on (tensor, pipeline) model parallel rank (0, 0): 8190735360
+sharded_state_dict metadata loaded from the checkpoint: {'distrib_optim_sharding_type': 'dp_reshardable', 'singleton_local_shards': False, 'chained_optim_avoid_prefix': True}
+ loading release distributed checkpoint from /workspace/checkpoints/Qwen3-8B_torch_dist
+could not find arguments in the checkpoint ...
+ checkpoint version 3.0
+  successfully loaded checkpoint from /workspace/checkpoints/Qwen3-8B_torch_dist [ t 1/1, p 1/1 ] at iteration 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 91.13, 'used_GB': 48.68, 'allocated_GB': 45.77, 'reserved_GB': 45.77}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 136.81, 'used_GB': 2.99, 'allocated_GB': 45.77, 'reserved_GB': 45.77}
+Timer sleep end (elapsed: 17.6s)
+Timer train_wait start
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 121.5, 'used_GB': 18.3, 'allocated_GB': 45.77, 'reserved_GB': 45.77}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 113.06, 'used_GB': 26.74, 'allocated_GB': 46.93, 'reserved_GB': 53.74}
+Timer update_weights end (elapsed: 0.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 119.74, 'used_GB': 20.06, 'allocated_GB': 46.93, 'reserved_GB': 46.93}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 111.8, 'used_GB': 28.0, 'allocated_GB': 46.93, 'reserved_GB': 54.9}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 89.27, 'used_GB': 50.53, 'allocated_GB': 46.93, 'reserved_GB': 46.93}
+Timer wake_up end (elapsed: 5.4s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 424.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 5.5s)
+rollout 0: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 543.375, 'rollout/response_lengths': 505.375, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.3408423364162445, 'rollout/log_probs': -0.34203964471817017, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Saving tensorboard log to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full/tensorboard.
+Timer actor_train start
+step 0: {'train/loss': 0.0065545236123778754, 'train/pg_loss': 0.0065545236123778754, 'train/entropy_loss': 0.34500605913191007, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01767834312633332, 'train/grad_norm': 0.8867459734128093, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 0}
+Timer actor_train end (elapsed: 71.8s)
+Timer train end (elapsed: 77.7s)
+Timer train_wait start
+perf 0: {'perf/sleep_time': 17.5909423828125, 'perf/update_weights_time': 1.0934431552886963, 'perf/wake_up_time': 5.448160171508789, 'perf/data_preprocess_time': 0.005191326141357422, 'perf/train_wait_time': 424.0690813064575, 'perf/log_probs_time': 5.53097939491272, 'perf/actor_train_time': 71.80409121513367, 'perf/train_time': 77.683109998703, 'perf/log_probs_tflops': 24.297088158994427, 'perf/actor_train_tflops': 5.614722992362817, 'perf/actor_train_tok_per_s': 121.07945178153894, 'perf/step_time': 501.7521913051605, 'perf/wait_time_ratio': 0.8451763413396696}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.8, 'used_GB': 54.0, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.9, 'used_GB': 5.9, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.59, 'used_GB': 21.21, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.65, 'used_GB': 29.15, 'allocated_GB': 48.54, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.63, 'used_GB': 55.17, 'allocated_GB': 48.54, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 70.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 1: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 542.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.36975812911987305, 'rollout/log_probs': -0.37090054154396057, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 1: {'train/loss': 7.450580596923828e-09, 'train/pg_loss': 7.450580596923828e-09, 'train/entropy_loss': 0.3762049078941345, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01825607381761074, 'train/grad_norm': 0.8604727236488183, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 1}
+Timer actor_train end (elapsed: 29.1s)
+Timer train end (elapsed: 29.9s)
+Timer train_wait start
+perf 1: {'perf/sleep_time': 18.598387479782104, 'perf/update_weights_time': 0.5106661319732666, 'perf/wake_up_time': 5.708265781402588, 'perf/data_preprocess_time': 0.004355430603027344, 'perf/train_wait_time': 70.2828459739685, 'perf/log_probs_time': 0.41602540016174316, 'perf/actor_train_time': 29.11638593673706, 'perf/train_time': 29.851321935653687, 'perf/log_probs_tflops': 322.1796723766617, 'perf/actor_train_tflops': 13.810257297973639, 'perf/actor_train_tok_per_s': 297.8391624167292, 'perf/step_time': 100.13416790962219, 'perf/wait_time_ratio': 0.7018867529553298}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.79, 'used_GB': 54.01, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.89, 'used_GB': 5.91, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.59, 'used_GB': 21.22, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.64, 'used_GB': 29.16, 'allocated_GB': 48.54, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.62, 'used_GB': 55.18, 'allocated_GB': 48.54, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 88.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 2: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 542.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': 0.0, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.395530104637146, 'rollout/log_probs': -0.397880494594574, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+Timer actor_train start
+step 2: {'train/loss': 3.725290298461914e-09, 'train/pg_loss': 3.725290298461914e-09, 'train/entropy_loss': 0.38038766384124756, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.019069496542215347, 'train/grad_norm': 0.8955818902745886, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 2}
+Timer actor_train end (elapsed: 21.8s)
+Timer train end (elapsed: 22.5s)
+Timer train_wait start
+perf 2: {'perf/sleep_time': 18.42322850227356, 'perf/update_weights_time': 0.5127522945404053, 'perf/wake_up_time': 5.684528589248657, 'perf/data_preprocess_time': 0.004477262496948242, 'perf/train_wait_time': 88.41986775398254, 'perf/log_probs_time': 0.41314268112182617, 'perf/actor_train_time': 21.807538747787476, 'perf/train_time': 22.538898468017578, 'perf/log_probs_tflops': 324.7305181760761, 'perf/actor_train_tflops': 18.456008053860106, 'perf/actor_train_tok_per_s': 398.027494087596, 'perf/step_time': 110.95876622200012, 'perf/wait_time_ratio': 0.7968714033560629}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.78, 'used_GB': 54.02, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.88, 'used_GB': 5.92, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.57, 'used_GB': 21.23, 'allocated_GB': 47.38, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.63, 'used_GB': 29.17, 'allocated_GB': 48.55, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.61, 'used_GB': 55.19, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 102.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 3: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 542.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3766801655292511, 'rollout/log_probs': -0.37843579053878784, 'rollout/advantages': 3.725290298461914e-09, 'rollout/returns': 3.725290298461914e-09}
+Timer actor_train start
+step 3: {'train/loss': -3.725290298461914e-09, 'train/pg_loss': -3.725290298461914e-09, 'train/entropy_loss': 0.36151596903800964, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01856038346886635, 'train/grad_norm': 0.9168889614256617, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 3}
+Timer actor_train end (elapsed: 26.5s)
+Timer train end (elapsed: 27.2s)
+Timer train_wait start
+perf 3: {'perf/sleep_time': 18.32149028778076, 'perf/update_weights_time': 0.511207103729248, 'perf/wake_up_time': 5.757622718811035, 'perf/data_preprocess_time': 0.004326581954956055, 'perf/train_wait_time': 101.95870447158813, 'perf/log_probs_time': 0.41994237899780273, 'perf/actor_train_time': 26.489814281463623, 'perf/train_time': 27.228907108306885, 'perf/log_probs_tflops': 319.17121892755034, 'perf/actor_train_tflops': 15.179440621203746, 'perf/actor_train_tok_per_s': 327.3711135856575, 'perf/step_time': 129.18761157989502, 'perf/wait_time_ratio': 0.7892297351478831}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.77, 'used_GB': 54.03, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.88, 'used_GB': 5.93, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.57, 'used_GB': 21.24, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.63, 'used_GB': 29.18, 'allocated_GB': 48.55, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.6, 'used_GB': 55.2, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 84.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 4: {'rollout/raw_reward': 0.4375, 'rollout/total_lengths': 541.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': 3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.30184027552604675, 'rollout/log_probs': -0.3020396828651428, 'rollout/advantages': 1.1175870895385742e-08, 'rollout/returns': 1.1175870895385742e-08}
+Timer actor_train start
+step 4: {'train/loss': -7.450580596923828e-09, 'train/pg_loss': -7.450580596923828e-09, 'train/entropy_loss': 0.31201428174972534, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017329102382063866, 'train/grad_norm': 0.9128503832192627, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 4}
+Timer actor_train end (elapsed: 22.5s)
+Timer train end (elapsed: 23.2s)
+Timer train_wait start
+perf 4: {'perf/sleep_time': 18.733806610107422, 'perf/update_weights_time': 0.5100553035736084, 'perf/wake_up_time': 5.70266318321228, 'perf/data_preprocess_time': 0.004531145095825195, 'perf/train_wait_time': 84.35374927520752, 'perf/log_probs_time': 0.4215660095214844, 'perf/actor_train_time': 22.459903717041016, 'perf/train_time': 23.205533742904663, 'perf/log_probs_tflops': 317.3436831312987, 'perf/actor_train_tflops': 17.869352223848765, 'perf/actor_train_tok_per_s': 385.397912166134, 'perf/step_time': 107.55928301811218, 'perf/wait_time_ratio': 0.784253547515773}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.76, 'used_GB': 54.04, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.87, 'used_GB': 5.93, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.56, 'used_GB': 21.24, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.62, 'used_GB': 29.18, 'allocated_GB': 48.55, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.33, 'used_GB': 22.47, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.39, 'used_GB': 30.41, 'allocated_GB': 48.55, 'reserved_GB': 57.31}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.53, 'used_GB': 55.27, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 378.6s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 5: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 539.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': 0.0, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.36330193281173706, 'rollout/log_probs': -0.364193320274353, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 5: {'train/loss': 3.725290298461914e-09, 'train/pg_loss': 3.725290298461914e-09, 'train/entropy_loss': 0.3668745458126068, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.016411591321229935, 'train/grad_norm': 0.8064496643288974, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 5}
+Timer actor_train end (elapsed: 25.9s)
+Timer train end (elapsed: 26.7s)
+Timer train_wait start
+perf 5: {'perf/sleep_time': 18.61060905456543, 'perf/update_weights_time': 1.0449161529541016, 'perf/wake_up_time': 5.7183356285095215, 'perf/data_preprocess_time': 0.004391670227050781, 'perf/train_wait_time': 378.56231570243835, 'perf/log_probs_time': 0.4192068576812744, 'perf/actor_train_time': 25.933683395385742, 'perf/train_time': 26.67377996444702, 'perf/log_probs_tflops': 317.9255874121482, 'perf/actor_train_tflops': 15.41739186565761, 'perf/actor_train_tok_per_s': 332.5404983364001, 'perf/step_time': 405.2360956668854, 'perf/wait_time_ratio': 0.9341771864607699}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.69, 'used_GB': 54.11, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.8, 'used_GB': 6.0, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.49, 'used_GB': 21.31, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.55, 'used_GB': 29.25, 'allocated_GB': 48.55, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.53, 'used_GB': 55.27, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 73.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 6: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 535.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.36389777064323425, 'rollout/log_probs': -0.36433643102645874, 'rollout/advantages': -1.4901161193847656e-08, 'rollout/returns': -1.4901161193847656e-08}
+Timer actor_train start
+step 6: {'train/loss': 1.862645149230957e-08, 'train/pg_loss': 1.862645149230957e-08, 'train/entropy_loss': 0.3560733497142792, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017318949103355408, 'train/grad_norm': 0.8759802028278421, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 6}
+Timer actor_train end (elapsed: 22.7s)
+Timer train end (elapsed: 23.4s)
+Timer train_wait start
+perf 6: {'perf/sleep_time': 18.42431378364563, 'perf/update_weights_time': 0.5245814323425293, 'perf/wake_up_time': 5.8038365840911865, 'perf/data_preprocess_time': 0.004519224166870117, 'perf/train_wait_time': 73.23048305511475, 'perf/log_probs_time': 0.4170660972595215, 'perf/actor_train_time': 22.67482566833496, 'perf/train_time': 23.41138744354248, 'perf/log_probs_tflops': 317.1369120434072, 'perf/actor_train_tflops': 17.499634546816676, 'perf/actor_train_tok_per_s': 377.51117142893435, 'perf/step_time': 96.64187049865723, 'perf/wait_time_ratio': 0.7577510935711063}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.18, 'used_GB': 54.62, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.8, 'used_GB': 6.0, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.49, 'used_GB': 21.31, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.55, 'used_GB': 29.25, 'allocated_GB': 48.55, 'reserved_GB': 56.15}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.53, 'used_GB': 55.28, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 109.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 7: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 533.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.38859063386917114, 'rollout/log_probs': -0.38966041803359985, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 7: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.38720762729644775, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017419353127479553, 'train/grad_norm': 0.7917726638171214, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 7}
+Timer actor_train end (elapsed: 24.5s)
+Timer train end (elapsed: 25.2s)
+Timer train_wait start
+perf 7: {'perf/sleep_time': 18.685306549072266, 'perf/update_weights_time': 0.5192899703979492, 'perf/wake_up_time': 5.742984294891357, 'perf/data_preprocess_time': 0.004262208938598633, 'perf/train_wait_time': 109.04997539520264, 'perf/log_probs_time': 0.4226212501525879, 'perf/actor_train_time': 24.484558820724487, 'perf/train_time': 25.22817301750183, 'perf/log_probs_tflops': 312.0730333096252, 'perf/actor_train_tflops': 16.159820943711185, 'perf/actor_train_tok_per_s': 348.62788676326346, 'perf/step_time': 134.27814841270447, 'perf/wait_time_ratio': 0.8121200410065015}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.69, 'used_GB': 54.12, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.8, 'used_GB': 6.01, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.49, 'used_GB': 21.32, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.55, 'used_GB': 29.26, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.52, 'used_GB': 55.28, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 126.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 8: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 532.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3705856204032898, 'rollout/log_probs': -0.3717464208602905, 'rollout/advantages': -3.725290298461914e-09, 'rollout/returns': -3.725290298461914e-09}
+Timer actor_train start
+step 8: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.37359723448753357, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01836499013006687, 'train/grad_norm': 0.8788097413376981, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 8}
+Timer actor_train end (elapsed: 23.3s)
+Timer train end (elapsed: 24.0s)
+Timer train_wait start
+perf 8: {'perf/sleep_time': 18.68481945991516, 'perf/update_weights_time': 0.5146009922027588, 'perf/wake_up_time': 5.694982290267944, 'perf/data_preprocess_time': 0.00449681282043457, 'perf/train_wait_time': 126.21169233322144, 'perf/log_probs_time': 0.41784143447875977, 'perf/actor_train_time': 23.286118745803833, 'perf/train_time': 24.024147748947144, 'perf/log_probs_tflops': 314.8884606111228, 'perf/actor_train_tflops': 16.950885742554618, 'perf/actor_train_tok_per_s': 365.71143920386413, 'perf/step_time': 150.23584008216858, 'perf/wait_time_ratio': 0.8400904355724467}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.68, 'used_GB': 54.12, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.79, 'used_GB': 6.01, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.48, 'used_GB': 21.32, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.54, 'used_GB': 29.26, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.52, 'used_GB': 55.28, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 83.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 9: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 537.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3318510353565216, 'rollout/log_probs': -0.3326590955257416, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 9: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.3220110237598419, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01843053475022316, 'train/grad_norm': 0.9957541691000602, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 9}
+Timer actor_train end (elapsed: 25.6s)
+Timer train end (elapsed: 26.3s)
+Timer train_wait start
+perf 9: {'perf/sleep_time': 18.501652479171753, 'perf/update_weights_time': 0.522660493850708, 'perf/wake_up_time': 5.848883628845215, 'perf/data_preprocess_time': 0.004281759262084961, 'perf/train_wait_time': 83.22405099868774, 'perf/log_probs_time': 0.41873908042907715, 'perf/actor_train_time': 25.577837228775024, 'perf/train_time': 26.31641411781311, 'perf/log_probs_tflops': 317.37687394904924, 'perf/actor_train_tflops': 15.587490743435866, 'perf/actor_train_tok_per_s': 336.22858426532696, 'perf/step_time': 109.54046511650085, 'perf/wait_time_ratio': 0.7597562317283891}
+[2026-12-02 12:36:39.440330] saving checkpoint at iteration       9 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 12:38:04.698820] successfully saved checkpoint from iteration       9 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.65, 'used_GB': 54.16, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.75, 'used_GB': 6.06, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.44, 'used_GB': 21.37, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.5, 'used_GB': 29.31, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.26, 'used_GB': 22.54, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.32, 'used_GB': 30.48, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.46, 'used_GB': 55.34, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 469.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 10: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 534.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.28537485003471375, 'rollout/log_probs': -0.28673094511032104, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 10: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.28580570220947266, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.016758792102336884, 'train/grad_norm': 1.0082100372491338, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 10}
+Timer actor_train end (elapsed: 42.2s)
+Timer train end (elapsed: 43.0s)
+Timer train_wait start
+perf 10: {'perf/sleep_time': 18.722893953323364, 'perf/update_weights_time': 1.0381526947021484, 'perf/wake_up_time': 5.761036157608032, 'perf/data_preprocess_time': 0.004406452178955078, 'perf/train_wait_time': 469.04844999313354, 'perf/log_probs_time': 0.42310667037963867, 'perf/actor_train_time': 42.19984984397888, 'perf/train_time': 42.950439453125, 'perf/log_probs_tflops': 312.46052796791383, 'perf/actor_train_tflops': 9.398431565682289, 'perf/actor_train_tok_per_s': 202.74953658918716, 'perf/step_time': 511.99888944625854, 'perf/wait_time_ratio': 0.9161122409863484}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.62, 'used_GB': 54.18, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.73, 'used_GB': 6.08, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.42, 'used_GB': 21.38, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.48, 'used_GB': 29.33, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.46, 'used_GB': 55.34, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 88.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 11: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 541.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3701631724834442, 'rollout/log_probs': -0.3713291883468628, 'rollout/advantages': -1.4901161193847656e-08, 'rollout/returns': -1.4901161193847656e-08}
+Timer actor_train start
+step 11: {'train/loss': 1.862645149230957e-08, 'train/pg_loss': 1.862645149230957e-08, 'train/entropy_loss': 0.3709355592727661, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018133260309696198, 'train/grad_norm': 0.8934885136015954, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 11}
+Timer actor_train end (elapsed: 22.1s)
+Timer train end (elapsed: 22.8s)
+Timer train_wait start
+perf 11: {'perf/sleep_time': 18.652236461639404, 'perf/update_weights_time': 0.5117514133453369, 'perf/wake_up_time': 5.703620433807373, 'perf/data_preprocess_time': 0.0044403076171875, 'perf/train_wait_time': 88.28923773765564, 'perf/log_probs_time': 0.418046236038208, 'perf/actor_train_time': 22.090786457061768, 'perf/train_time': 22.830103635787964, 'perf/log_probs_tflops': 320.47324568103363, 'perf/actor_train_tflops': 18.193915508844675, 'perf/actor_train_tok_per_s': 392.38077905683156, 'perf/step_time': 111.1193413734436, 'perf/wait_time_ratio': 0.7945442858677335}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.62, 'used_GB': 54.18, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.73, 'used_GB': 6.08, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.42, 'used_GB': 21.38, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.48, 'used_GB': 29.33, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.46, 'used_GB': 55.35, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 82.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 12: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 535.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.353005588054657, 'rollout/log_probs': -0.35262084007263184, 'rollout/advantages': -3.725290298461914e-09, 'rollout/returns': -3.725290298461914e-09}
+Timer actor_train start
+step 12: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.34627780318260193, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01740076206624508, 'train/grad_norm': 0.9079407343680458, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 12}
+Timer actor_train end (elapsed: 21.0s)
+Timer train end (elapsed: 21.7s)
+Timer train_wait start
+perf 12: {'perf/sleep_time': 18.504727840423584, 'perf/update_weights_time': 0.5098059177398682, 'perf/wake_up_time': 5.732390880584717, 'perf/data_preprocess_time': 0.004380464553833008, 'perf/train_wait_time': 82.70536732673645, 'perf/log_probs_time': 0.4128565788269043, 'perf/actor_train_time': 21.003801107406616, 'perf/train_time': 21.73671579360962, 'perf/log_probs_tflops': 320.82896571025964, 'perf/actor_train_tflops': 18.918911176273273, 'perf/actor_train_tok_per_s': 408.11660499761814, 'perf/step_time': 104.44208312034607, 'perf/wait_time_ratio': 0.791877803044555}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.62, 'used_GB': 54.19, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.72, 'used_GB': 6.08, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.41, 'used_GB': 21.39, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.47, 'used_GB': 29.33, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.46, 'used_GB': 55.35, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 82.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 13: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 541.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3828139007091522, 'rollout/log_probs': -0.3841470181941986, 'rollout/advantages': -1.4901161193847656e-08, 'rollout/returns': -1.4901161193847656e-08}
+Timer actor_train start
+step 13: {'train/loss': 1.1175870895385742e-08, 'train/pg_loss': 1.1175870895385742e-08, 'train/entropy_loss': 0.38541048765182495, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018297845497727394, 'train/grad_norm': 0.837728560275519, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 13}
+Timer actor_train end (elapsed: 23.8s)
+Timer train end (elapsed: 24.6s)
+Timer train_wait start
+perf 13: {'perf/sleep_time': 18.33112335205078, 'perf/update_weights_time': 0.5089809894561768, 'perf/wake_up_time': 5.728137969970703, 'perf/data_preprocess_time': 0.004193305969238281, 'perf/train_wait_time': 82.41373443603516, 'perf/log_probs_time': 0.4199788570404053, 'perf/actor_train_time': 23.844676733016968, 'perf/train_time': 24.586169719696045, 'perf/log_probs_tflops': 318.6953670791743, 'perf/actor_train_tflops': 16.83964737814868, 'perf/actor_train_tok_per_s': 363.1837871808416, 'perf/step_time': 106.9999041557312, 'perf/wait_time_ratio': 0.7702225070789548}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.62, 'used_GB': 54.19, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.72, 'used_GB': 6.08, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.41, 'used_GB': 21.39, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.47, 'used_GB': 29.33, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.46, 'used_GB': 55.35, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 107.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 14: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 532.875, 'rollout/response_lengths': 508.125, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.313173770904541, 'rollout/log_probs': -0.31352919340133667, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+Timer actor_train start
+step 14: {'train/loss': 0.01143909562264568, 'train/pg_loss': 0.01143909562264568, 'train/entropy_loss': 0.3219435875999385, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01700637273096364, 'train/grad_norm': 0.9260944206965223, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 14}
+Timer actor_train end (elapsed: 21.4s)
+Timer train end (elapsed: 22.2s)
+Timer train_wait start
+perf 14: {'perf/sleep_time': 18.482927799224854, 'perf/update_weights_time': 0.5081055164337158, 'perf/wake_up_time': 5.701756000518799, 'perf/data_preprocess_time': 0.004349470138549805, 'perf/train_wait_time': 107.1926498413086, 'perf/log_probs_time': 0.41364264488220215, 'perf/actor_train_time': 21.448193550109863, 'perf/train_time': 22.178752422332764, 'perf/log_probs_tflops': 318.47153974873953, 'perf/actor_train_tflops': 18.42580491176627, 'perf/actor_train_tok_per_s': 397.5159949988575, 'perf/step_time': 129.37140226364136, 'perf/wait_time_ratio': 0.828565262227463}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.62, 'used_GB': 54.19, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.72, 'used_GB': 6.08, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+Timer sleep end (elapsed: 18.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.41, 'used_GB': 21.39, 'allocated_GB': 47.39, 'reserved_GB': 48.19}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.47, 'used_GB': 29.33, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.24, 'used_GB': 22.56, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.3, 'used_GB': 30.51, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.44, 'used_GB': 55.36, 'allocated_GB': 48.55, 'reserved_GB': 49.35}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 365.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 15: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 537.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3410504162311554, 'rollout/log_probs': -0.34233084321022034, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 15: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.34299182891845703, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018007656559348106, 'train/grad_norm': 0.9072311614775117, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 15}
+Timer actor_train end (elapsed: 22.8s)
+Timer train end (elapsed: 23.6s)
+Timer train_wait start
+perf 15: {'perf/sleep_time': 18.345324516296387, 'perf/update_weights_time': 1.037400722503662, 'perf/wake_up_time': 5.7743823528289795, 'perf/data_preprocess_time': 0.005259275436401367, 'perf/train_wait_time': 365.12554931640625, 'perf/log_probs_time': 0.42178988456726074, 'perf/actor_train_time': 22.834965229034424, 'perf/train_time': 23.579715728759766, 'perf/log_probs_tflops': 315.2318062431611, 'perf/actor_train_tflops': 17.46815716603405, 'perf/actor_train_tok_per_s': 376.79058906821115, 'perf/step_time': 388.705265045166, 'perf/wait_time_ratio': 0.9393378020593061}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.6, 'used_GB': 54.2, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.71, 'used_GB': 6.1, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.4, 'used_GB': 21.4, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.46, 'used_GB': 29.35, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.44, 'used_GB': 55.37, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 140.9s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 16: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 535.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.36909520626068115, 'rollout/log_probs': -0.37059709429740906, 'rollout/advantages': -2.2351741790771484e-08, 'rollout/returns': -2.2351741790771484e-08}
+Timer actor_train start
+step 16: {'train/loss': 1.862645149230957e-08, 'train/pg_loss': 1.862645149230957e-08, 'train/entropy_loss': 0.37262222170829773, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.016683056950569153, 'train/grad_norm': 0.8293058864770523, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 16}
+Timer actor_train end (elapsed: 22.8s)
+Timer train end (elapsed: 23.5s)
+Timer train_wait start
+perf 16: {'perf/sleep_time': 18.6040358543396, 'perf/update_weights_time': 0.5102806091308594, 'perf/wake_up_time': 5.756734132766724, 'perf/data_preprocess_time': 0.004448413848876953, 'perf/train_wait_time': 140.90218997001648, 'perf/log_probs_time': 0.4208362102508545, 'perf/actor_train_time': 22.787196159362793, 'perf/train_time': 23.526453733444214, 'perf/log_probs_tflops': 314.2957347051612, 'perf/actor_train_tflops': 17.413334878891913, 'perf/actor_train_tok_per_s': 375.64955074487614, 'perf/step_time': 164.4286437034607, 'perf/wait_time_ratio': 0.8569199793688437}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.6, 'used_GB': 54.2, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.71, 'used_GB': 6.1, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.4, 'used_GB': 21.4, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.46, 'used_GB': 29.35, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.44, 'used_GB': 55.37, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 140.6s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 17: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 535.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.37273457646369934, 'rollout/log_probs': -0.37458348274230957, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 17: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.3732846975326538, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018413741141557693, 'train/grad_norm': 0.8754612183948999, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 17}
+Timer actor_train end (elapsed: 24.0s)
+Timer train end (elapsed: 24.8s)
+Timer train_wait start
+perf 17: {'perf/sleep_time': 18.551917552947998, 'perf/update_weights_time': 0.5099842548370361, 'perf/wake_up_time': 5.694180011749268, 'perf/data_preprocess_time': 0.004395008087158203, 'perf/train_wait_time': 140.62102723121643, 'perf/log_probs_time': 0.4165608882904053, 'perf/actor_train_time': 24.025712251663208, 'perf/train_time': 24.761526584625244, 'perf/log_probs_tflops': 317.6730168830303, 'perf/actor_train_tflops': 16.523566841127963, 'perf/actor_train_tok_per_s': 356.45145127413014, 'perf/step_time': 165.38255381584167, 'perf/wait_time_ratio': 0.8502772752427205}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.6, 'used_GB': 54.2, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.71, 'used_GB': 6.1, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.4, 'used_GB': 21.41, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.46, 'used_GB': 29.35, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.44, 'used_GB': 55.37, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 73.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 18: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 538.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.33706578612327576, 'rollout/log_probs': -0.33843058347702026, 'rollout/advantages': -3.725290298461914e-09, 'rollout/returns': -3.725290298461914e-09}
+Timer actor_train start
+step 18: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.3449920415878296, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018273988738656044, 'train/grad_norm': 0.9203072811684682, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 18}
+Timer actor_train end (elapsed: 24.6s)
+Timer train end (elapsed: 25.4s)
+Timer train_wait start
+perf 18: {'perf/sleep_time': 18.413875341415405, 'perf/update_weights_time': 0.5119552612304688, 'perf/wake_up_time': 5.726160764694214, 'perf/data_preprocess_time': 0.004725933074951172, 'perf/train_wait_time': 73.4230043888092, 'perf/log_probs_time': 0.41934704780578613, 'perf/actor_train_time': 24.622472763061523, 'perf/train_time': 25.36022186279297, 'perf/log_probs_tflops': 317.21765224952304, 'perf/actor_train_tflops': 16.207667758976932, 'perf/actor_train_tok_per_s': 349.599330775326, 'perf/step_time': 98.78322625160217, 'perf/wait_time_ratio': 0.743274006882503}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.6, 'used_GB': 54.21, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.71, 'used_GB': 6.1, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.4, 'used_GB': 21.41, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.46, 'used_GB': 29.35, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.44, 'used_GB': 55.37, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 82.6s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 19: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 532.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3626064956188202, 'rollout/log_probs': -0.3638152480125427, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 19: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.3608575165271759, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017933731898665428, 'train/grad_norm': 0.8499064309846927, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 19}
+Timer actor_train end (elapsed: 21.6s)
+Timer train end (elapsed: 22.4s)
+Timer train_wait start
+perf 19: {'perf/sleep_time': 18.57922077178955, 'perf/update_weights_time': 0.5157759189605713, 'perf/wake_up_time': 5.744214773178101, 'perf/data_preprocess_time': 0.004391670227050781, 'perf/train_wait_time': 82.59119892120361, 'perf/log_probs_time': 0.4136219024658203, 'perf/actor_train_time': 21.621946811676025, 'perf/train_time': 22.355376958847046, 'perf/log_probs_tflops': 317.9481252177727, 'perf/actor_train_tflops': 18.24678086346037, 'perf/actor_train_tok_per_s': 393.6740791260966, 'perf/step_time': 104.94657588005066, 'perf/wait_time_ratio': 0.7869832648527927}
+[2026-12-02 13:08:05.618820] saving checkpoint at iteration      19 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 13:09:23.361130] successfully saved checkpoint from iteration      19 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.6, 'used_GB': 54.2, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.71, 'used_GB': 6.1, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.4, 'used_GB': 21.41, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.46, 'used_GB': 29.35, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.23, 'used_GB': 22.57, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.29, 'used_GB': 30.52, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.43, 'used_GB': 55.38, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 473.5s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 20: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 536.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3191344141960144, 'rollout/log_probs': -0.3205094337463379, 'rollout/advantages': -1.4901161193847656e-08, 'rollout/returns': -1.4901161193847656e-08}
+Timer actor_train start
+step 20: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.3185964822769165, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01786457747220993, 'train/grad_norm': 0.9131059777003686, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 20}
+Timer actor_train end (elapsed: 40.4s)
+Timer train end (elapsed: 41.1s)
+Timer train_wait start
+perf 20: {'perf/sleep_time': 18.38555073738098, 'perf/update_weights_time': 1.023197889328003, 'perf/wake_up_time': 5.6938934326171875, 'perf/data_preprocess_time': 0.0044214725494384766, 'perf/train_wait_time': 473.5344638824463, 'perf/log_probs_time': 0.42003560066223145, 'perf/actor_train_time': 40.37407970428467, 'perf/train_time': 41.11408019065857, 'perf/log_probs_tflops': 315.49536207852157, 'perf/actor_train_tflops': 9.846858545439725, 'perf/actor_train_tok_per_s': 212.41351042089212, 'perf/step_time': 514.6485440731049, 'perf/wait_time_ratio': 0.9201123161346816}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.59, 'used_GB': 54.22, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.69, 'used_GB': 6.11, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.38, 'used_GB': 21.42, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.44, 'used_GB': 29.36, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.43, 'used_GB': 55.38, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 73.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 21: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 524.75, 'rollout/response_lengths': 500.75, 'rollout/rewards': 0.0, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.32071083784103394, 'rollout/log_probs': -0.321769654750824, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+Timer actor_train start
+step 21: {'train/loss': 0.03369937464408856, 'train/pg_loss': 0.03369937464408856, 'train/entropy_loss': 0.32441645149463305, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01823405486253042, 'train/grad_norm': 0.6998184232564176, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 21}
+Timer actor_train end (elapsed: 25.4s)
+Timer train end (elapsed: 26.1s)
+Timer train_wait start
+perf 21: {'perf/sleep_time': 18.578657388687134, 'perf/update_weights_time': 0.5178687572479248, 'perf/wake_up_time': 5.741250276565552, 'perf/data_preprocess_time': 0.004505634307861328, 'perf/train_wait_time': 73.0047562122345, 'perf/log_probs_time': 0.3598639965057373, 'perf/actor_train_time': 25.416759729385376, 'perf/train_time': 26.09669041633606, 'perf/log_probs_tflops': 360.41497544190196, 'perf/actor_train_tflops': 15.308840486825074, 'perf/actor_train_tok_per_s': 330.3332167197156, 'perf/step_time': 99.10144662857056, 'perf/wait_time_ratio': 0.7366669074554913}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.59, 'used_GB': 54.22, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.69, 'used_GB': 6.11, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.38, 'used_GB': 21.42, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.44, 'used_GB': 29.36, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.43, 'used_GB': 55.38, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 101.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 22: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 537.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.35648074746131897, 'rollout/log_probs': -0.35838884115219116, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 22: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.35847580432891846, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017505183815956116, 'train/grad_norm': 0.8890452847548763, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 22}
+Timer actor_train end (elapsed: 23.5s)
+Timer train end (elapsed: 24.2s)
+Timer train_wait start
+perf 22: {'perf/sleep_time': 18.628171682357788, 'perf/update_weights_time': 0.5118458271026611, 'perf/wake_up_time': 5.747509002685547, 'perf/data_preprocess_time': 0.004732847213745117, 'perf/train_wait_time': 101.34786105155945, 'perf/log_probs_time': 0.41941022872924805, 'perf/actor_train_time': 23.47658395767212, 'perf/train_time': 24.224428415298462, 'perf/log_probs_tflops': 316.71797849411064, 'perf/actor_train_tflops': 16.97454280942817, 'perf/actor_train_tok_per_s': 366.15207798112544, 'perf/step_time': 125.57228946685791, 'perf/wait_time_ratio': 0.807087785703772}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.59, 'used_GB': 54.22, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.69, 'used_GB': 6.11, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.38, 'used_GB': 21.42, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.44, 'used_GB': 29.36, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.42, 'used_GB': 55.38, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 148.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 23: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 537.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3407689332962036, 'rollout/log_probs': -0.3422362208366394, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 23: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.347356379032135, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017599506303668022, 'train/grad_norm': 0.9904394294862963, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 23}
+Timer actor_train end (elapsed: 22.5s)
+Timer train end (elapsed: 23.2s)
+Timer train_wait start
+perf 23: {'perf/sleep_time': 18.52130699157715, 'perf/update_weights_time': 0.5093803405761719, 'perf/wake_up_time': 5.747679948806763, 'perf/data_preprocess_time': 0.0044176578521728516, 'perf/train_wait_time': 148.13186478614807, 'perf/log_probs_time': 0.4113953113555908, 'perf/actor_train_time': 22.467072010040283, 'perf/train_time': 23.19872260093689, 'perf/log_probs_tflops': 322.7349971203303, 'perf/actor_train_tflops': 17.72883416668578, 'perf/actor_train_tok_per_s': 382.426334689288, 'perf/step_time': 171.33058738708496, 'perf/wait_time_ratio': 0.8645967252273272}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.58, 'used_GB': 54.22, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.69, 'used_GB': 6.11, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.38, 'used_GB': 21.42, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.44, 'used_GB': 29.36, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.42, 'used_GB': 55.38, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 73.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 24: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 538.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.31732770800590515, 'rollout/log_probs': -0.3178342878818512, 'rollout/advantages': -2.2351741790771484e-08, 'rollout/returns': -2.2351741790771484e-08}
+Timer actor_train start
+step 24: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.3228505849838257, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01752661168575287, 'train/grad_norm': 0.8751937787877448, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 24}
+Timer actor_train end (elapsed: 18.9s)
+Timer train end (elapsed: 19.7s)
+Timer train_wait start
+perf 24: {'perf/sleep_time': 18.50211238861084, 'perf/update_weights_time': 0.5144217014312744, 'perf/wake_up_time': 5.7489588260650635, 'perf/data_preprocess_time': 0.0045206546783447266, 'perf/train_wait_time': 73.4411883354187, 'perf/log_probs_time': 0.4201047420501709, 'perf/actor_train_time': 18.911408185958862, 'perf/train_time': 19.65054154396057, 'perf/log_probs_tflops': 316.94647467093455, 'perf/actor_train_tflops': 21.122284867850976, 'perf/actor_train_tok_per_s': 455.5980133936887, 'perf/step_time': 93.09172987937927, 'perf/wait_time_ratio': 0.7889120594340426}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.58, 'used_GB': 54.22, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.69, 'used_GB': 6.11, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.38, 'used_GB': 21.42, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.44, 'used_GB': 29.36, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.21, 'used_GB': 22.59, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.27, 'used_GB': 30.53, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.42, 'used_GB': 55.39, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 392.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 25: {'rollout/raw_reward': 0.4375, 'rollout/total_lengths': 537.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': 3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.36168572306632996, 'rollout/log_probs': -0.3630814850330353, 'rollout/advantages': 3.725290298461914e-09, 'rollout/returns': 3.725290298461914e-09}
+Timer actor_train start
+step 25: {'train/loss': 7.450580596923828e-09, 'train/pg_loss': 7.450580596923828e-09, 'train/entropy_loss': 0.35010141134262085, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018166620284318924, 'train/grad_norm': 0.915696273477355, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 25}
+Timer actor_train end (elapsed: 20.6s)
+Timer train end (elapsed: 21.3s)
+Timer train_wait start
+perf 25: {'perf/sleep_time': 18.533998489379883, 'perf/update_weights_time': 1.0212900638580322, 'perf/wake_up_time': 5.7548346519470215, 'perf/data_preprocess_time': 0.005258798599243164, 'perf/train_wait_time': 392.0908854007721, 'perf/log_probs_time': 0.4202754497528076, 'perf/actor_train_time': 20.588052988052368, 'perf/train_time': 21.328463792800903, 'perf/log_probs_tflops': 316.3666903098229, 'perf/actor_train_tflops': 19.374511004114062, 'perf/actor_train_tok_per_s': 417.91227198575126, 'perf/step_time': 413.419349193573, 'perf/wait_time_ratio': 0.9484096140289399}
+[2026-12-02 13:31:42.780910] saving checkpoint at iteration      25 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 13:33:00.805503] successfully saved checkpoint from iteration      25 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.58, 'used_GB': 54.23, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.68, 'used_GB': 6.12, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.38, 'used_GB': 21.43, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.43, 'used_GB': 29.37, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.21, 'used_GB': 22.59, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.27, 'used_GB': 30.53, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.41, 'used_GB': 55.39, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 519.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 26: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 538.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.35454779863357544, 'rollout/log_probs': -0.3554472327232361, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 26: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.35218554735183716, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01741497404873371, 'train/grad_norm': 0.8781788846788497, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 26}
+Timer actor_train end (elapsed: 36.8s)
+Timer train end (elapsed: 37.6s)
+Timer train_wait start
+perf 26: {'perf/sleep_time': 18.72992515563965, 'perf/update_weights_time': 1.0338261127471924, 'perf/wake_up_time': 5.8346405029296875, 'perf/data_preprocess_time': 0.004447460174560547, 'perf/train_wait_time': 519.7136924266815, 'perf/log_probs_time': 0.41930127143859863, 'perf/actor_train_time': 36.820316553115845, 'perf/train_time': 37.561073780059814, 'perf/log_probs_tflops': 317.7040297967507, 'perf/actor_train_tflops': 10.853820616352447, 'perf/actor_train_tok_per_s': 234.10988299258796, 'perf/step_time': 557.2747662067413, 'perf/wait_time_ratio': 0.9325986460220861}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.57, 'used_GB': 54.23, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.68, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.37, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.43, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 93.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 27: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 540.8125, 'rollout/response_lengths': 509.8125, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.3891582489013672, 'rollout/log_probs': -0.39026519656181335, 'rollout/advantages': 7.450580596923828e-09, 'rollout/returns': 7.450580596923828e-09}
+Timer actor_train start
+step 27: {'train/loss': -0.006436178551828567, 'train/pg_loss': -0.006436178551828567, 'train/entropy_loss': 0.38857885194464875, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01795338982239181, 'train/grad_norm': 0.844128064826046, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 27}
+Timer actor_train end (elapsed: 22.0s)
+Timer train end (elapsed: 22.7s)
+Timer train_wait start
+perf 27: {'perf/sleep_time': 18.63655424118042, 'perf/update_weights_time': 0.5092830657958984, 'perf/wake_up_time': 5.829880952835083, 'perf/data_preprocess_time': 0.004511833190917969, 'perf/train_wait_time': 93.30602550506592, 'perf/log_probs_time': 0.420778751373291, 'perf/actor_train_time': 21.95090627670288, 'perf/train_time': 22.69143843650818, 'perf/log_probs_tflops': 317.8296533166834, 'perf/actor_train_tflops': 18.277509318228617, 'perf/actor_train_tok_per_s': 394.1978472744733, 'perf/step_time': 115.9974639415741, 'perf/wait_time_ratio': 0.8043798746502125}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.37, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.9s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 94.5s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 28: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 545.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.38861724734306335, 'rollout/log_probs': -0.3891063630580902, 'rollout/advantages': -3.725290298461914e-09, 'rollout/returns': -3.725290298461914e-09}
+Timer actor_train start
+step 28: {'train/loss': -7.450580596923828e-09, 'train/pg_loss': -7.450580596923828e-09, 'train/entropy_loss': 0.3815199136734009, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01807108148932457, 'train/grad_norm': 0.9481769071790278, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 28}
+Timer actor_train end (elapsed: 22.4s)
+Timer train end (elapsed: 23.1s)
+Timer train_wait start
+perf 28: {'perf/sleep_time': 18.729211807250977, 'perf/update_weights_time': 0.5407636165618896, 'perf/wake_up_time': 5.877020597457886, 'perf/data_preprocess_time': 0.0050640106201171875, 'perf/train_wait_time': 94.52931475639343, 'perf/log_probs_time': 0.42145872116088867, 'perf/actor_train_time': 22.391772031784058, 'perf/train_time': 23.13326907157898, 'perf/log_probs_tflops': 319.9695479008881, 'perf/actor_train_tflops': 18.067434271479346, 'perf/actor_train_tok_per_s': 389.60739630685305, 'perf/step_time': 117.66258382797241, 'perf/wait_time_ratio': 0.80339315762944}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.0s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.37, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 75.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 29: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 519.625, 'rollout/response_lengths': 491.125, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 0.8125, 'rollout/rollout_log_probs': -0.31313666701316833, 'rollout/log_probs': -0.31536683440208435, 'rollout/advantages': -1.862645149230957e-08, 'rollout/returns': -1.862645149230957e-08}
+Timer actor_train start
+step 29: {'train/loss': 0.02125219596072474, 'train/pg_loss': 0.02125219596072474, 'train/entropy_loss': 0.31051881964439104, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01943910306997049, 'train/grad_norm': 0.8599508956818458, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 29}
+Timer actor_train end (elapsed: 22.0s)
+Timer train end (elapsed: 22.7s)
+Timer train_wait start
+perf 29: {'perf/sleep_time': 18.973556518554688, 'perf/update_weights_time': 0.5049433708190918, 'perf/wake_up_time': 5.965935230255127, 'perf/data_preprocess_time': 0.004423618316650391, 'perf/train_wait_time': 75.17709159851074, 'perf/log_probs_time': 0.3551292419433594, 'perf/actor_train_time': 21.985284328460693, 'perf/train_time': 22.659897565841675, 'perf/log_probs_tflops': 361.6019367800564, 'perf/actor_train_tflops': 17.52291484277698, 'perf/actor_train_tok_per_s': 378.1620412903756, 'perf/step_time': 97.83698916435242, 'perf/wait_time_ratio': 0.7683913031320269}
+[2026-12-02 13:46:31.563923] saving checkpoint at iteration      29 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 13:47:50.974429] successfully saved checkpoint from iteration      29 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 21.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.37, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.2, 'used_GB': 22.6, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.26, 'used_GB': 30.54, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 465.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 30: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 536.125, 'rollout/response_lengths': 510.625, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.30175670981407166, 'rollout/log_probs': -0.30333298444747925, 'rollout/advantages': -1.4901161193847656e-08, 'rollout/returns': -1.4901161193847656e-08}
+Timer actor_train start
+step 30: {'train/loss': 0.0013464116408162484, 'train/pg_loss': 0.0013464116408162484, 'train/entropy_loss': 0.3034742675183599, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01769453630015491, 'train/grad_norm': 1.0132035954350993, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 30}
+Timer actor_train end (elapsed: 39.6s)
+Timer train end (elapsed: 40.3s)
+Timer train_wait start
+perf 30: {'perf/sleep_time': 21.557767152786255, 'perf/update_weights_time': 1.0401268005371094, 'perf/wake_up_time': 6.029825210571289, 'perf/data_preprocess_time': 0.005282878875732422, 'perf/train_wait_time': 465.71520948410034, 'perf/log_probs_time': 0.4156303405761719, 'perf/actor_train_time': 39.59098839759827, 'perf/train_time': 40.3235547542572, 'perf/log_probs_tflops': 318.9161297172134, 'perf/actor_train_tflops': 10.044044741578695, 'perf/actor_train_tok_per_s': 216.6654672486119, 'perf/step_time': 506.03876423835754, 'perf/wait_time_ratio': 0.9203152849071781}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 24.2s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 103.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 31: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 537.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.2840080261230469, 'rollout/log_probs': -0.2863585352897644, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 31: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.29303622245788574, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.016903690993785858, 'train/grad_norm': 0.8652572112159058, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 31}
+Timer actor_train end (elapsed: 26.3s)
+Timer train end (elapsed: 27.1s)
+Timer train_wait start
+perf 31: {'perf/sleep_time': 24.2061870098114, 'perf/update_weights_time': 0.5424444675445557, 'perf/wake_up_time': 6.052657604217529, 'perf/data_preprocess_time': 0.00448918342590332, 'perf/train_wait_time': 103.66003513336182, 'perf/log_probs_time': 0.40984177589416504, 'perf/actor_train_time': 26.337870836257935, 'perf/train_time': 27.066694259643555, 'perf/log_probs_tflops': 323.9581637048101, 'perf/actor_train_tflops': 15.123271347972345, 'perf/actor_train_tok_per_s': 326.22226957586315, 'perf/step_time': 130.72672939300537, 'perf/wait_time_ratio': 0.7929521040928621}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.3s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 68.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 32: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 535.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3663257360458374, 'rollout/log_probs': -0.3677651584148407, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 32: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.3515964448451996, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017818165943026543, 'train/grad_norm': 1.0009756097556441, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 32}
+Timer actor_train end (elapsed: 24.4s)
+Timer train end (elapsed: 25.2s)
+Timer train_wait start
+perf 32: {'perf/sleep_time': 20.284873723983765, 'perf/update_weights_time': 0.522014856338501, 'perf/wake_up_time': 6.348431825637817, 'perf/data_preprocess_time': 0.004366874694824219, 'perf/train_wait_time': 68.33577632904053, 'perf/log_probs_time': 0.4114048480987549, 'perf/actor_train_time': 24.430042028427124, 'perf/train_time': 25.158602476119995, 'perf/log_probs_tflops': 321.5009729047291, 'perf/actor_train_tflops': 16.24234523635665, 'perf/actor_train_tok_per_s': 350.3882633537621, 'perf/step_time': 93.49437880516052, 'perf/wait_time_ratio': 0.7309078599415076}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 153.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 33: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 530.375, 'rollout/response_lengths': 503.625, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.3305014967918396, 'rollout/log_probs': -0.33162227272987366, 'rollout/advantages': -1.6763806343078613e-08, 'rollout/returns': -1.6763806343078613e-08}
+Timer actor_train start
+step 33: {'train/loss': 0.008314703143421134, 'train/pg_loss': 0.008314703143421134, 'train/entropy_loss': 0.34283239724885206, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017420765187255677, 'train/grad_norm': 0.7632115920892901, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 33}
+Timer actor_train end (elapsed: 21.1s)
+Timer train end (elapsed: 21.8s)
+Timer train_wait start
+perf 33: {'perf/sleep_time': 20.261411428451538, 'perf/update_weights_time': 0.5178213119506836, 'perf/wake_up_time': 6.776873826980591, 'perf/data_preprocess_time': 0.0043866634368896484, 'perf/train_wait_time': 153.6761770248413, 'perf/log_probs_time': 0.3524038791656494, 'perf/actor_train_time': 21.146097898483276, 'perf/train_time': 21.820621252059937, 'perf/log_probs_tflops': 372.0467840802702, 'perf/actor_train_tflops': 18.60069842252968, 'perf/actor_train_tok_per_s': 401.3033534952407, 'perf/step_time': 175.49679827690125, 'perf/wait_time_ratio': 0.8756637074504854}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.4, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 190.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 34: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 535.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.36643335223197937, 'rollout/log_probs': -0.36773720383644104, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 34: {'train/loss': 3.725290298461914e-09, 'train/pg_loss': 3.725290298461914e-09, 'train/entropy_loss': 0.36883270740509033, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01781562902033329, 'train/grad_norm': 0.8159278672700547, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 34}
+Timer actor_train end (elapsed: 19.2s)
+Timer train end (elapsed: 20.0s)
+Timer train_wait start
+perf 34: {'perf/sleep_time': 20.32832956314087, 'perf/update_weights_time': 0.5139355659484863, 'perf/wake_up_time': 6.077638626098633, 'perf/data_preprocess_time': 0.004864931106567383, 'perf/train_wait_time': 189.98518252372742, 'perf/log_probs_time': 0.4154493808746338, 'perf/actor_train_time': 19.23284602165222, 'perf/train_time': 19.97025752067566, 'perf/log_probs_tflops': 318.37127376688284, 'perf/actor_train_tflops': 20.63144712318933, 'perf/actor_train_tok_per_s': 445.0719352904507, 'perf/step_time': 209.95544004440308, 'perf/wait_time_ratio': 0.9048833527892767}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.24, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.13, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.44, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.38, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.2, 'used_GB': 22.61, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.26, 'used_GB': 30.55, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.3s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 382.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 35: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 538.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3586511015892029, 'rollout/log_probs': -0.35947519540786743, 'rollout/advantages': -1.4901161193847656e-08, 'rollout/returns': -1.4901161193847656e-08}
+Timer actor_train start
+step 35: {'train/loss': 3.725290298461914e-09, 'train/pg_loss': 3.725290298461914e-09, 'train/entropy_loss': 0.3790992796421051, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017355242744088173, 'train/grad_norm': 0.8140997909234494, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 35}
+Timer actor_train end (elapsed: 20.3s)
+Timer train end (elapsed: 21.1s)
+Timer train_wait start
+perf 35: {'perf/sleep_time': 20.472004413604736, 'perf/update_weights_time': 1.029465913772583, 'perf/wake_up_time': 6.264822006225586, 'perf/data_preprocess_time': 0.005256175994873047, 'perf/train_wait_time': 382.659339427948, 'perf/log_probs_time': 0.4170360565185547, 'perf/actor_train_time': 20.347587823867798, 'perf/train_time': 21.0841703414917, 'perf/log_probs_tflops': 319.27744686863525, 'perf/actor_train_tflops': 19.631350191970515, 'perf/actor_train_tok_per_s': 423.44085572115824, 'perf/step_time': 403.7435097694397, 'perf/wait_time_ratio': 0.9477783052078486}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.2s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 79.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 36: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 534.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.4022291302680969, 'rollout/log_probs': -0.40357258915901184, 'rollout/advantages': -3.725290298461914e-09, 'rollout/returns': -3.725290298461914e-09}
+Timer actor_train start
+step 36: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.39243224263191223, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017956307157874107, 'train/grad_norm': 0.8700785515938222, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 36}
+Timer actor_train end (elapsed: 23.1s)
+Timer train end (elapsed: 23.8s)
+Timer train_wait start
+perf 36: {'perf/sleep_time': 20.390861988067627, 'perf/update_weights_time': 0.5053024291992188, 'perf/wake_up_time': 6.248074769973755, 'perf/data_preprocess_time': 0.0043048858642578125, 'perf/train_wait_time': 79.16942501068115, 'perf/log_probs_time': 0.4276912212371826, 'perf/actor_train_time': 23.053678274154663, 'perf/train_time': 23.799220085144043, 'perf/log_probs_tflops': 308.96335765488925, 'perf/actor_train_tflops': 17.195639782277482, 'perf/actor_train_tok_per_s': 370.96032564953396, 'perf/step_time': 102.9686450958252, 'perf/wait_time_ratio': 0.7688692507996401}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.2s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 167.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 37: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 540.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3635767102241516, 'rollout/log_probs': -0.36477017402648926, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 37: {'train/loss': 1.862645149230957e-08, 'train/pg_loss': 1.862645149230957e-08, 'train/entropy_loss': 0.3533269464969635, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018354568630456924, 'train/grad_norm': 0.8748645337009201, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 37}
+Timer actor_train end (elapsed: 23.3s)
+Timer train end (elapsed: 24.0s)
+Timer train_wait start
+perf 37: {'perf/sleep_time': 20.483401775360107, 'perf/update_weights_time': 0.5120694637298584, 'perf/wake_up_time': 6.16251540184021, 'perf/data_preprocess_time': 0.004445075988769531, 'perf/train_wait_time': 167.05517649650574, 'perf/log_probs_time': 0.423128604888916, 'perf/actor_train_time': 23.295058250427246, 'perf/train_time': 24.04064106941223, 'perf/log_probs_tflops': 315.87374934294627, 'perf/actor_train_tflops': 17.212477098407, 'perf/actor_train_tok_per_s': 371.23753488967515, 'perf/step_time': 191.09581756591797, 'perf/wait_time_ratio': 0.8741958804979105}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 131.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 38: {'rollout/raw_reward': 0.4375, 'rollout/total_lengths': 539.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': 3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.2905527651309967, 'rollout/log_probs': -0.29176896810531616, 'rollout/advantages': 7.450580596923828e-09, 'rollout/returns': 7.450580596923828e-09}
+Timer actor_train start
+step 38: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.2902337610721588, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01787709817290306, 'train/grad_norm': 1.0288678601633268, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 38}
+Timer actor_train end (elapsed: 20.8s)
+Timer train end (elapsed: 21.5s)
+Timer train_wait start
+perf 38: {'perf/sleep_time': 20.435598373413086, 'perf/update_weights_time': 0.5180137157440186, 'perf/wake_up_time': 6.0762107372283936, 'perf/data_preprocess_time': 0.00427556037902832, 'perf/train_wait_time': 131.74925255775452, 'perf/log_probs_time': 0.4181351661682129, 'perf/actor_train_time': 20.79361319541931, 'perf/train_time': 21.532662630081177, 'perf/log_probs_tflops': 318.89129058503147, 'perf/actor_train_tflops': 19.237589185472846, 'perf/actor_train_tok_per_s': 414.93510141376913, 'perf/step_time': 153.2819151878357, 'perf/wait_time_ratio': 0.8595224844124991}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.4, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.2s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 101.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 39: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 540.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': 0.0, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.28611665964126587, 'rollout/log_probs': -0.28789249062538147, 'rollout/advantages': 3.725290298461914e-09, 'rollout/returns': 3.725290298461914e-09}
+Timer actor_train start
+step 39: {'train/loss': -2.9802322387695312e-08, 'train/pg_loss': -2.9802322387695312e-08, 'train/entropy_loss': 0.29824772477149963, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01766691356897354, 'train/grad_norm': 0.9721425856414413, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 39}
+Timer actor_train end (elapsed: 16.2s)
+Timer train end (elapsed: 17.0s)
+Timer train_wait start
+perf 39: {'perf/sleep_time': 20.413451671600342, 'perf/update_weights_time': 0.5233955383300781, 'perf/wake_up_time': 6.158576250076294, 'perf/data_preprocess_time': 0.0044558048248291016, 'perf/train_wait_time': 101.3276309967041, 'perf/log_probs_time': 0.41515302658081055, 'perf/actor_train_time': 16.223187685012817, 'perf/train_time': 16.954500436782837, 'perf/log_probs_tflops': 321.7897457339721, 'perf/actor_train_tflops': 24.703897185546698, 'perf/actor_train_tok_per_s': 532.8176045195751, 'perf/step_time': 118.28213143348694, 'perf/wait_time_ratio': 0.8566605096534231}
+[2026-12-02 14:21:16.639024] saving checkpoint at iteration      39 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 14:22:33.649887] successfully saved checkpoint from iteration      39 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.56, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.67, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 22.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.36, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.42, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.19, 'used_GB': 22.61, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.25, 'used_GB': 30.55, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.39, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 505.8s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 40: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 540.6875, 'rollout/response_lengths': 511.9375, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.360698401927948, 'rollout/log_probs': -0.36136624217033386, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 40: {'train/loss': 6.106496221081065e-05, 'train/pg_loss': 6.106496221081065e-05, 'train/entropy_loss': 0.36247669769983826, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018742316023303014, 'train/grad_norm': 0.8943839139247562, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 40}
+Timer actor_train end (elapsed: 36.3s)
+Timer train end (elapsed: 37.0s)
+Timer train_wait start
+perf 40: {'perf/sleep_time': 22.427218914031982, 'perf/update_weights_time': 1.068289041519165, 'perf/wake_up_time': 6.033950090408325, 'perf/data_preprocess_time': 0.005259275436401367, 'perf/train_wait_time': 505.8002552986145, 'perf/log_probs_time': 0.4283323287963867, 'perf/actor_train_time': 36.28596639633179, 'perf/train_time': 37.03569841384888, 'perf/log_probs_tflops': 312.1471480498156, 'perf/actor_train_tflops': 11.054084661075274, 'perf/actor_train_tok_per_s': 238.41172935866868, 'perf/step_time': 542.8359537124634, 'perf/wait_time_ratio': 0.931773681974156}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 22.2s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.39, 'used_GB': 55.41, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 7.2s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 218.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 41: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 538.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3142405152320862, 'rollout/log_probs': -0.3158688545227051, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 41: {'train/loss': 7.450580596923828e-09, 'train/pg_loss': 7.450580596923828e-09, 'train/entropy_loss': 0.3145023286342621, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01855037920176983, 'train/grad_norm': 0.9779588710604707, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 41}
+Timer actor_train end (elapsed: 21.5s)
+Timer train end (elapsed: 22.2s)
+Timer train_wait start
+perf 41: {'perf/sleep_time': 22.152190685272217, 'perf/update_weights_time': 0.5479860305786133, 'perf/wake_up_time': 7.1712868213653564, 'perf/data_preprocess_time': 0.004258871078491211, 'perf/train_wait_time': 218.12522912025452, 'perf/log_probs_time': 0.40834760665893555, 'perf/actor_train_time': 21.45684313774109, 'perf/train_time': 22.192413091659546, 'perf/log_probs_tflops': 325.76150788958995, 'perf/actor_train_tflops': 18.59881221590424, 'perf/actor_train_tok_per_s': 401.17737473035487, 'perf/step_time': 240.31764221191406, 'perf/wait_time_ratio': 0.9076538331210403}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.25, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 22.2s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.39, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 94.5s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 42: {'rollout/raw_reward': 0.25, 'rollout/total_lengths': 539.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': 1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.29906103014945984, 'rollout/log_probs': -0.3000742197036743, 'rollout/advantages': 1.4901161193847656e-08, 'rollout/returns': 1.4901161193847656e-08}
+Timer actor_train start
+step 42: {'train/loss': -3.725290298461914e-08, 'train/pg_loss': -3.725290298461914e-08, 'train/entropy_loss': 0.2978234589099884, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.019725175574421883, 'train/grad_norm': 1.0342599119025413, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 42}
+Timer actor_train end (elapsed: 16.1s)
+Timer train end (elapsed: 16.8s)
+Timer train_wait start
+perf 42: {'perf/sleep_time': 22.16156244277954, 'perf/update_weights_time': 0.5484044551849365, 'perf/wake_up_time': 6.1362831592559814, 'perf/data_preprocess_time': 0.0041806697845458984, 'perf/train_wait_time': 94.4686291217804, 'perf/log_probs_time': 0.41646790504455566, 'perf/actor_train_time': 16.05699372291565, 'perf/train_time': 16.79234504699707, 'perf/log_probs_tflops': 320.470581186229, 'perf/actor_train_tflops': 24.93599621663272, 'perf/actor_train_tok_per_s': 537.8341767472439, 'perf/step_time': 111.26097416877747, 'perf/wait_time_ratio': 0.8490724607397029}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.39, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 128.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.3s)
+rollout 43: {'rollout/raw_reward': 0.4375, 'rollout/total_lengths': 521.375, 'rollout/response_lengths': 496.625, 'rollout/rewards': 3.725290298461914e-09, 'rollout/truncated': 0.875, 'rollout/rollout_log_probs': -0.3578810691833496, 'rollout/log_probs': -0.35886237025260925, 'rollout/advantages': 3.725290298461914e-09, 'rollout/returns': 3.725290298461914e-09}
+Timer actor_train start
+step 43: {'train/loss': 0.015479444287269144, 'train/pg_loss': 0.015479444287269144, 'train/entropy_loss': 0.36247238439545054, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018281513697069478, 'train/grad_norm': 0.7288341490645532, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 43}
+Timer actor_train end (elapsed: 15.8s)
+Timer train end (elapsed: 16.4s)
+Timer train_wait start
+perf 43: {'perf/sleep_time': 20.33310866355896, 'perf/update_weights_time': 0.5580251216888428, 'perf/wake_up_time': 6.044771194458008, 'perf/data_preprocess_time': 0.004232645034790039, 'perf/train_wait_time': 128.43484258651733, 'perf/log_probs_time': 0.34505534172058105, 'perf/actor_train_time': 15.779254674911499, 'perf/train_time': 16.444392442703247, 'perf/log_probs_tflops': 373.43370894253957, 'perf/actor_train_tflops': 24.498361685110716, 'perf/actor_train_tok_per_s': 528.6688232026262, 'perf/step_time': 144.87923502922058, 'perf/wait_time_ratio': 0.8864958636799359}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 21.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.39, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.7s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 98.9s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.3s)
+rollout 44: {'rollout/raw_reward': 0.375, 'rollout/total_lengths': 521.25, 'rollout/response_lengths': 497.0, 'rollout/rewards': 7.450580596923828e-09, 'rollout/truncated': 0.875, 'rollout/rollout_log_probs': -0.36506709456443787, 'rollout/log_probs': -0.3658626079559326, 'rollout/advantages': 7.450580596923828e-09, 'rollout/returns': 7.450580596923828e-09}
+Timer actor_train start
+step 44: {'train/loss': -0.015090527908662915, 'train/pg_loss': -0.015090527908662915, 'train/entropy_loss': 0.36268649494623995, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01804027518995811, 'train/grad_norm': 0.7730182320491434, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 44}
+Timer actor_train end (elapsed: 15.8s)
+Timer train end (elapsed: 16.5s)
+Timer train_wait start
+perf 44: {'perf/sleep_time': 21.53157353401184, 'perf/update_weights_time': 0.5710759162902832, 'perf/wake_up_time': 6.738882780075073, 'perf/data_preprocess_time': 0.004225254058837891, 'perf/train_wait_time': 98.87200832366943, 'perf/log_probs_time': 0.34602880477905273, 'perf/actor_train_time': 15.794912815093994, 'perf/train_time': 16.462634086608887, 'perf/log_probs_tflops': 372.3168516407598, 'perf/actor_train_tflops': 24.469718196083377, 'perf/actor_train_tok_per_s': 528.0181092250219, 'perf/step_time': 115.33464241027832, 'perf/wait_time_ratio': 0.857262018223054}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.14, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.8s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.39, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.19, 'used_GB': 22.62, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.25, 'used_GB': 30.56, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 406.6s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 45: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 547.25, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.2980521321296692, 'rollout/log_probs': -0.2990027070045471, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 45: {'train/loss': 2.60770320892334e-08, 'train/pg_loss': 2.60770320892334e-08, 'train/entropy_loss': 0.3124609589576721, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01848742924630642, 'train/grad_norm': 1.1198459819070474, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 45}
+Timer actor_train end (elapsed: 15.8s)
+Timer train end (elapsed: 16.6s)
+Timer train_wait start
+perf 45: {'perf/sleep_time': 20.768078565597534, 'perf/update_weights_time': 1.062922716140747, 'perf/wake_up_time': 6.05158805847168, 'perf/data_preprocess_time': 0.004408121109008789, 'perf/train_wait_time': 406.61453437805176, 'perf/log_probs_time': 0.4114689826965332, 'perf/actor_train_time': 15.826874494552612, 'perf/train_time': 16.55858325958252, 'perf/log_probs_tflops': 328.96810429239787, 'perf/actor_train_tflops': 25.657656777285194, 'perf/actor_train_tok_per_s': 553.2362061134492, 'perf/step_time': 423.1731176376343, 'perf/wait_time_ratio': 0.9608704273276599}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.2s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 118.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 46: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 539.75, 'rollout/response_lengths': 512.0, 'rollout/rewards': 0.0, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.33458760380744934, 'rollout/log_probs': -0.3364770710468292, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+Timer actor_train start
+step 46: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.329202264547348, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017430070787668228, 'train/grad_norm': 0.9123414293753903, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 46}
+Timer actor_train end (elapsed: 17.2s)
+Timer train end (elapsed: 17.9s)
+Timer train_wait start
+perf 46: {'perf/sleep_time': 19.24892234802246, 'perf/update_weights_time': 0.5500669479370117, 'perf/wake_up_time': 5.796468496322632, 'perf/data_preprocess_time': 0.004233837127685547, 'perf/train_wait_time': 118.00731468200684, 'perf/log_probs_time': 0.40758681297302246, 'perf/actor_train_time': 17.192853450775146, 'perf/train_time': 17.919373035430908, 'perf/log_probs_tflops': 327.4549172582429, 'perf/actor_train_tflops': 23.288683260127705, 'perf/actor_train_tok_per_s': 502.30172814104003, 'perf/step_time': 135.92668771743774, 'perf/wait_time_ratio': 0.8681688391268577}
+[2026-12-02 14:49:50.367121] saving checkpoint at iteration      46 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 14:51:10.044823] successfully saved checkpoint from iteration      46 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.55, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.66, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.8s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.45, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.41, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.19, 'used_GB': 22.62, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.24, 'used_GB': 30.56, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 419.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 47: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 538.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3138308823108673, 'rollout/log_probs': -0.3151177167892456, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 47: {'train/loss': 1.1175870895385742e-08, 'train/pg_loss': 1.1175870895385742e-08, 'train/entropy_loss': 0.31389811635017395, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01610422134399414, 'train/grad_norm': 0.8937606824223139, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 47}
+Timer actor_train end (elapsed: 38.4s)
+Timer train end (elapsed: 39.2s)
+Timer train_wait start
+perf 47: {'perf/sleep_time': 18.81242299079895, 'perf/update_weights_time': 1.0723176002502441, 'perf/wake_up_time': 5.818207025527954, 'perf/data_preprocess_time': 0.004459857940673828, 'perf/train_wait_time': 419.6957013607025, 'perf/log_probs_time': 0.4202244281768799, 'perf/actor_train_time': 38.44122862815857, 'perf/train_time': 39.180237770080566, 'perf/log_probs_tflops': 316.5549451970645, 'perf/actor_train_tflops': 10.381363362659945, 'perf/actor_train_tok_per_s': 223.92624552313495, 'perf/step_time': 458.8759391307831, 'perf/wait_time_ratio': 0.9146169270842638}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.9s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 95.3s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 48: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 542.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3243446350097656, 'rollout/log_probs': -0.32616284489631653, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 48: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.32877475023269653, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017626052722334862, 'train/grad_norm': 0.907195683047201, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 48}
+Timer actor_train end (elapsed: 25.8s)
+Timer train end (elapsed: 26.5s)
+Timer train_wait start
+perf 48: {'perf/sleep_time': 18.851377487182617, 'perf/update_weights_time': 0.5493185520172119, 'perf/wake_up_time': 5.8326544761657715, 'perf/data_preprocess_time': 0.00444793701171875, 'perf/train_wait_time': 95.28585743904114, 'perf/log_probs_time': 0.42098021507263184, 'perf/actor_train_time': 25.772703170776367, 'perf/train_time': 26.51294207572937, 'perf/log_probs_tflops': 318.3867920653017, 'perf/actor_train_tflops': 15.601918740745546, 'perf/actor_train_tok_per_s': 336.48003247999105, 'perf/step_time': 121.79879951477051, 'perf/wait_time_ratio': 0.7823218112054203}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.9s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.8s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 97.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 49: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 540.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3326982259750366, 'rollout/log_probs': -0.3338731825351715, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 49: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.3255157470703125, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018603306263685226, 'train/grad_norm': 0.9611310376292576, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 49}
+Timer actor_train end (elapsed: 23.6s)
+Timer train end (elapsed: 24.3s)
+Timer train_wait start
+perf 49: {'perf/sleep_time': 18.895860195159912, 'perf/update_weights_time': 0.5512316226959229, 'perf/wake_up_time': 5.794581413269043, 'perf/data_preprocess_time': 0.00439763069152832, 'perf/train_wait_time': 97.21415638923645, 'perf/log_probs_time': 0.41347622871398926, 'perf/actor_train_time': 23.554868698120117, 'perf/train_time': 24.288620471954346, 'perf/log_probs_tflops': 322.94202168499726, 'perf/actor_train_tflops': 17.006528577708536, 'perf/actor_train_tok_per_s': 366.8031484586262, 'perf/step_time': 121.5027768611908, 'perf/wait_time_ratio': 0.8000982273869959}
+[2026-12-02 15:01:32.551993] saving checkpoint at iteration      49 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 15:02:52.500228] successfully saved checkpoint from iteration      49 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.35, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.18, 'used_GB': 22.62, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.24, 'used_GB': 30.56, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 7.2s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 442.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 50: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 533.1875, 'rollout/response_lengths': 506.1875, 'rollout/rewards': 0.0, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.32548511028289795, 'rollout/log_probs': -0.3269185423851013, 'rollout/advantages': 7.450580596923828e-09, 'rollout/returns': 7.450580596923828e-09}
+Timer actor_train start
+step 50: {'train/loss': 0.01722431100434853, 'train/pg_loss': 0.01722431100434853, 'train/entropy_loss': 0.32243790104295283, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.019051115311786177, 'train/grad_norm': 0.9530265944914087, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 50}
+Timer actor_train end (elapsed: 39.4s)
+Timer train end (elapsed: 40.1s)
+Timer train_wait start
+perf 50: {'perf/sleep_time': 18.61820077896118, 'perf/update_weights_time': 1.0778605937957764, 'perf/wake_up_time': 7.241353988647461, 'perf/data_preprocess_time': 0.0044291019439697266, 'perf/train_wait_time': 442.03643679618835, 'perf/log_probs_time': 0.4160447120666504, 'perf/actor_train_time': 39.37118339538574, 'perf/train_time': 40.10671401023865, 'perf/log_probs_tflops': 316.82618410602805, 'perf/actor_train_tflops': 10.043934205722891, 'perf/actor_train_tok_per_s': 216.6813203029052, 'perf/step_time': 482.143150806427, 'perf/wait_time_ratio': 0.9168157549409203}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 7.3s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 81.6s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 51: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 537.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.31102991104125977, 'rollout/log_probs': -0.3122861087322235, 'rollout/advantages': -3.725290298461914e-09, 'rollout/returns': -3.725290298461914e-09}
+Timer actor_train start
+step 51: {'train/loss': 0.0, 'train/pg_loss': 0.0, 'train/entropy_loss': 0.3273444175720215, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018347371369600296, 'train/grad_norm': 0.9403293829454834, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 51}
+Timer actor_train end (elapsed: 22.2s)
+Timer train end (elapsed: 22.9s)
+Timer train_wait start
+perf 51: {'perf/sleep_time': 18.66345763206482, 'perf/update_weights_time': 0.5577425956726074, 'perf/wake_up_time': 7.250035285949707, 'perf/data_preprocess_time': 0.004387855529785156, 'perf/train_wait_time': 81.56991577148438, 'perf/log_probs_time': 0.4166603088378906, 'perf/actor_train_time': 22.17550539970398, 'perf/train_time': 22.91221833229065, 'perf/log_probs_tflops': 318.6569933168875, 'perf/actor_train_tflops': 17.961942989205607, 'perf/actor_train_tok_per_s': 387.45452900093517, 'perf/step_time': 104.48213410377502, 'perf/wait_time_ratio': 0.7807068306095902}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 5.9s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 104.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 52: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 535.6875, 'rollout/response_lengths': 510.9375, 'rollout/rewards': 0.0, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.3479456901550293, 'rollout/log_probs': -0.34903645515441895, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 52: {'train/loss': 0.003119269788082951, 'train/pg_loss': 0.003119269788082951, 'train/entropy_loss': 0.353239559441896, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017377375331493694, 'train/grad_norm': 0.8039617506318534, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 52}
+Timer actor_train end (elapsed: 16.0s)
+Timer train end (elapsed: 16.7s)
+Timer train_wait start
+perf 52: {'perf/sleep_time': 18.694885730743408, 'perf/update_weights_time': 0.5480878353118896, 'perf/wake_up_time': 5.871326923370361, 'perf/data_preprocess_time': 0.0043790340423583984, 'perf/train_wait_time': 104.04897260665894, 'perf/log_probs_time': 0.40940141677856445, 'perf/actor_train_time': 15.98412799835205, 'perf/train_time': 16.712747812271118, 'perf/log_probs_tflops': 323.49945911762757, 'perf/actor_train_tflops': 24.85737168211689, 'perf/actor_train_tok_per_s': 536.2194297295206, 'perf/step_time': 120.76172041893005, 'perf/wait_time_ratio': 0.8616055836709386}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 7.3s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 125.9s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 53: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 527.875, 'rollout/response_lengths': 506.375, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.37105226516723633, 'rollout/log_probs': -0.3724987506866455, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 53: {'train/loss': -0.009620103386413077, 'train/pg_loss': -0.009620103386413077, 'train/entropy_loss': 0.3563170949784775, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018565842499705897, 'train/grad_norm': 0.7507664023051582, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 53}
+Timer actor_train end (elapsed: 19.9s)
+Timer train end (elapsed: 20.6s)
+Timer train_wait start
+perf 53: {'perf/sleep_time': 18.66603136062622, 'perf/update_weights_time': 0.5430474281311035, 'perf/wake_up_time': 7.341524362564087, 'perf/data_preprocess_time': 0.00445246696472168, 'perf/train_wait_time': 125.91246771812439, 'perf/log_probs_time': 0.35254430770874023, 'perf/actor_train_time': 19.884488105773926, 'perf/train_time': 20.55537247657776, 'perf/log_probs_tflops': 370.09492476181396, 'perf/actor_train_tflops': 19.68492098101116, 'perf/actor_train_tok_per_s': 424.75320234909674, 'perf/step_time': 146.46784019470215, 'perf/wait_time_ratio': 0.8596594825918566}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 18.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 7.4s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 86.6s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 54: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 536.75, 'rollout/response_lengths': 509.5, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 0.8125, 'rollout/rollout_log_probs': -0.36325594782829285, 'rollout/log_probs': -0.36410197615623474, 'rollout/advantages': 3.725290298461914e-09, 'rollout/returns': 3.725290298461914e-09}
+Timer actor_train start
+step 54: {'train/loss': -0.0024533894157971205, 'train/pg_loss': -0.0024533894157971205, 'train/entropy_loss': 0.3622558713544222, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.01963029736040619, 'train/grad_norm': 0.9344528267895577, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 54}
+Timer actor_train end (elapsed: 22.5s)
+Timer train end (elapsed: 23.2s)
+Timer train_wait start
+perf 54: {'perf/sleep_time': 18.709255695343018, 'perf/update_weights_time': 0.5672671794891357, 'perf/wake_up_time': 7.421318292617798, 'perf/data_preprocess_time': 0.004150867462158203, 'perf/train_wait_time': 86.61317253112793, 'perf/log_probs_time': 0.4115793704986572, 'perf/actor_train_time': 22.46221899986267, 'perf/train_time': 23.19967818260193, 'perf/log_probs_tflops': 322.4399974781947, 'perf/actor_train_tflops': 17.72438215295764, 'perf/actor_train_tok_per_s': 382.33088191565156, 'perf/step_time': 109.81285071372986, 'perf/wait_time_ratio': 0.7887343964589266}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.18, 'used_GB': 22.62, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.24, 'used_GB': 30.56, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.42, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 617.0s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 55: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 538.25, 'rollout/response_lengths': 504.75, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.3454565405845642, 'rollout/log_probs': -0.3464325964450836, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 55: {'train/loss': 0.007181765597429885, 'train/pg_loss': 0.007181765597429885, 'train/entropy_loss': 0.35224821592333766, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018341842885652705, 'train/grad_norm': 0.8955413246332209, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 55}
+Timer actor_train end (elapsed: 23.4s)
+Timer train end (elapsed: 24.1s)
+Timer train_wait start
+perf 55: {'perf/sleep_time': 19.556113958358765, 'perf/update_weights_time': 1.028883457183838, 'perf/wake_up_time': 6.004079341888428, 'perf/data_preprocess_time': 0.005217790603637695, 'perf/train_wait_time': 616.9899244308472, 'perf/log_probs_time': 0.4151575565338135, 'perf/actor_train_time': 23.405098915100098, 'perf/train_time': 24.141594648361206, 'perf/log_probs_tflops': 320.58520751419803, 'perf/actor_train_tflops': 17.059535432248882, 'perf/actor_train_tok_per_s': 367.9540099889883, 'perf/step_time': 641.1315190792084, 'perf/wait_time_ratio': 0.9623453317612066}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.26, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.3s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 110.4s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 56: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 539.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3298974335193634, 'rollout/log_probs': -0.33122533559799194, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 56: {'train/loss': 3.725290298461914e-09, 'train/pg_loss': 3.725290298461914e-09, 'train/entropy_loss': 0.3344608545303345, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017793826758861542, 'train/grad_norm': 0.8389930142235719, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 56}
+Timer actor_train end (elapsed: 20.9s)
+Timer train end (elapsed: 21.6s)
+Timer train_wait start
+perf 56: {'perf/sleep_time': 19.309759855270386, 'perf/update_weights_time': 0.5220236778259277, 'perf/wake_up_time': 6.141921520233154, 'perf/data_preprocess_time': 0.004305601119995117, 'perf/train_wait_time': 110.4103000164032, 'perf/log_probs_time': 0.420795202255249, 'perf/actor_train_time': 20.871302366256714, 'perf/train_time': 21.61297583580017, 'perf/log_probs_tflops': 316.7248643656263, 'perf/actor_train_tflops': 19.156874020780606, 'perf/actor_train_tok_per_s': 413.1989393217114, 'perf/step_time': 132.02327585220337, 'perf/wait_time_ratio': 0.8362942011831661}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 126.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 57: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 528.625, 'rollout/response_lengths': 504.375, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.3138631582260132, 'rollout/log_probs': -0.31479978561401367, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 57: {'train/loss': 0.007558844848784077, 'train/pg_loss': 0.007558844848784077, 'train/entropy_loss': 0.31356435631583024, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017880519408423366, 'train/grad_norm': 0.8000951293175341, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 57}
+Timer actor_train end (elapsed: 19.0s)
+Timer train end (elapsed: 19.7s)
+Timer train_wait start
+perf 57: {'perf/sleep_time': 19.46126961708069, 'perf/update_weights_time': 0.5036091804504395, 'perf/wake_up_time': 6.0239903926849365, 'perf/data_preprocess_time': 0.004835605621337891, 'perf/train_wait_time': 126.65094542503357, 'perf/log_probs_time': 0.35217976570129395, 'perf/actor_train_time': 19.04090905189514, 'perf/train_time': 19.713828802108765, 'perf/log_probs_tflops': 371.02729654631014, 'perf/actor_train_tflops': 20.587510713432867, 'perf/actor_train_tok_per_s': 444.2014809769902, 'perf/step_time': 146.36477422714233, 'perf/wait_time_ratio': 0.865310291316987}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 88.8s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.3s)
+rollout 58: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 528.625, 'rollout/response_lengths': 501.625, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 0.875, 'rollout/rollout_log_probs': -0.36095425486564636, 'rollout/log_probs': -0.36227932572364807, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 58: {'train/loss': 0.010341375271578308, 'train/pg_loss': 0.010341375271578308, 'train/entropy_loss': 0.3610073900448542, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017999032593533904, 'train/grad_norm': 0.7293250366069706, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 58}
+Timer actor_train end (elapsed: 22.6s)
+Timer train end (elapsed: 23.2s)
+Timer train_wait start
+perf 58: {'perf/sleep_time': 19.354928016662598, 'perf/update_weights_time': 0.5064907073974609, 'perf/wake_up_time': 6.105932950973511, 'perf/data_preprocess_time': 0.004396915435791016, 'perf/train_wait_time': 88.81202030181885, 'perf/log_probs_time': 0.3487820625305176, 'perf/actor_train_time': 22.55788564682007, 'perf/train_time': 23.2248272895813, 'perf/log_probs_tflops': 374.62866603695034, 'perf/actor_train_tflops': 17.377128451111286, 'perf/actor_train_tok_per_s': 374.94648800085145, 'perf/step_time': 112.03684759140015, 'perf/wait_time_ratio': 0.7927036703649272}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.2s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 171.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 59: {'rollout/raw_reward': 0.5, 'rollout/total_lengths': 535.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': 0.0, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.34407591819763184, 'rollout/log_probs': -0.3456043601036072, 'rollout/advantages': 0.0, 'rollout/returns': 0.0}
+Timer actor_train start
+step 59: {'train/loss': 7.450580596923828e-09, 'train/pg_loss': 7.450580596923828e-09, 'train/entropy_loss': 0.35256361961364746, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018931809812784195, 'train/grad_norm': 0.8616051606805619, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 59}
+Timer actor_train end (elapsed: 23.6s)
+Timer train end (elapsed: 24.3s)
+Timer train_wait start
+perf 59: {'perf/sleep_time': 19.363234996795654, 'perf/update_weights_time': 0.5040318965911865, 'perf/wake_up_time': 6.187914848327637, 'perf/data_preprocess_time': 0.006073474884033203, 'perf/train_wait_time': 171.66278314590454, 'perf/log_probs_time': 0.4185020923614502, 'perf/actor_train_time': 23.595774173736572, 'perf/train_time': 24.3479745388031, 'perf/log_probs_tflops': 316.34999787611866, 'perf/actor_train_tflops': 16.832649997607245, 'perf/actor_train_tok_per_s': 363.1158671427135, 'perf/step_time': 196.01075768470764, 'perf/wait_time_ratio': 0.8757824579303554}
+[2026-12-02 15:38:03.781010] saving checkpoint at iteration      59 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 15:39:20.223573] successfully saved checkpoint from iteration      59 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.18, 'used_GB': 22.62, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.24, 'used_GB': 30.56, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.6s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 555.8s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 60: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 534.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.3666355013847351, 'rollout/log_probs': -0.3672263026237488, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 60: {'train/loss': 1.1175870895385742e-08, 'train/pg_loss': 1.1175870895385742e-08, 'train/entropy_loss': 0.3749755620956421, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018634499981999397, 'train/grad_norm': 0.8653758602840605, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 60}
+Timer actor_train end (elapsed: 35.8s)
+Timer train end (elapsed: 36.5s)
+Timer train_wait start
+perf 60: {'perf/sleep_time': 19.493265867233276, 'perf/update_weights_time': 1.1297507286071777, 'perf/wake_up_time': 6.089388132095337, 'perf/data_preprocess_time': 0.004445552825927734, 'perf/train_wait_time': 555.8329780101776, 'perf/log_probs_time': 0.42212414741516113, 'perf/actor_train_time': 35.788341760635376, 'perf/train_time': 36.52977204322815, 'perf/log_probs_tflops': 313.0379394184973, 'perf/actor_train_tflops': 11.076864709415865, 'perf/actor_train_tok_per_s': 238.9604988462078, 'perf/step_time': 592.3627500534058, 'perf/wait_time_ratio': 0.9383320912060478}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.0s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 123.2s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.3s)
+rollout 61: {'rollout/raw_reward': 0.6875, 'rollout/total_lengths': 514.8125, 'rollout/response_lengths': 491.3125, 'rollout/rewards': -1.1175870895385742e-08, 'rollout/truncated': 0.8125, 'rollout/rollout_log_probs': -0.3590218126773834, 'rollout/log_probs': -0.36021319031715393, 'rollout/advantages': -1.1175870895385742e-08, 'rollout/returns': -1.1175870895385742e-08}
+Timer actor_train start
+step 61: {'train/loss': 0.021053273931682118, 'train/pg_loss': 0.021053273931682118, 'train/entropy_loss': 0.3559238311064909, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018507294217497774, 'train/grad_norm': 0.8379101161868303, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 61}
+Timer actor_train end (elapsed: 15.5s)
+Timer train end (elapsed: 16.2s)
+Timer train_wait start
+perf 61: {'perf/sleep_time': 19.697237014770508, 'perf/update_weights_time': 0.5053398609161377, 'perf/wake_up_time': 6.036368370056152, 'perf/data_preprocess_time': 0.004189252853393555, 'perf/train_wait_time': 123.24024510383606, 'perf/log_probs_time': 0.34344935417175293, 'perf/actor_train_time': 15.545331239700317, 'perf/train_time': 16.21002721786499, 'perf/log_probs_tflops': 370.36581519522844, 'perf/actor_train_tflops': 24.547929807615, 'perf/actor_train_tok_per_s': 529.8696999755145, 'perf/step_time': 139.45027232170105, 'perf/wait_time_ratio': 0.883757651039435}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.6s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 85.9s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 62: {'rollout/raw_reward': 0.625, 'rollout/total_lengths': 550.0, 'rollout/response_lengths': 512.0, 'rollout/rewards': -7.450580596923828e-09, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.31900525093078613, 'rollout/log_probs': -0.321067214012146, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 62: {'train/loss': 1.4901161193847656e-08, 'train/pg_loss': 1.4901161193847656e-08, 'train/entropy_loss': 0.3229868710041046, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.019328471273183823, 'train/grad_norm': 0.9476227077450872, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 62}
+Timer actor_train end (elapsed: 16.2s)
+Timer train end (elapsed: 16.9s)
+Timer train_wait start
+perf 62: {'perf/sleep_time': 19.603412628173828, 'perf/update_weights_time': 0.5052473545074463, 'perf/wake_up_time': 6.1250081062316895, 'perf/data_preprocess_time': 0.004392147064208984, 'perf/train_wait_time': 85.88196277618408, 'perf/log_probs_time': 0.41761350631713867, 'perf/actor_train_time': 16.196290254592896, 'perf/train_time': 16.932664155960083, 'perf/log_probs_tflops': 325.7894323559343, 'perf/actor_train_tflops': 25.200968560436277, 'perf/actor_train_tok_per_s': 543.3342982665133, 'perf/step_time': 102.81462693214417, 'perf/wait_time_ratio': 0.8353088012745955}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 20.0s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 97.1s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 63: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 538.25, 'rollout/response_lengths': 511.5, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.356891006231308, 'rollout/log_probs': -0.3588128685951233, 'rollout/advantages': -1.862645149230957e-08, 'rollout/returns': -1.862645149230957e-08}
+Timer actor_train start
+step 63: {'train/loss': 0.000488780926865683, 'train/pg_loss': 0.000488780926865683, 'train/entropy_loss': 0.3493185779798998, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.019197096689472216, 'train/grad_norm': 0.9149869824614354, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 63}
+Timer actor_train end (elapsed: 17.4s)
+Timer train end (elapsed: 18.1s)
+Timer train_wait start
+perf 63: {'perf/sleep_time': 19.984260082244873, 'perf/update_weights_time': 0.5224630832672119, 'perf/wake_up_time': 6.0694420337677, 'perf/data_preprocess_time': 0.004223346710205078, 'perf/train_wait_time': 97.11724877357483, 'perf/log_probs_time': 0.41210007667541504, 'perf/actor_train_time': 17.394102573394775, 'perf/train_time': 18.125730514526367, 'perf/log_probs_tflops': 322.9488691961015, 'perf/actor_train_tflops': 22.95385804407918, 'perf/actor_train_tok_per_s': 495.11033775163094, 'perf/step_time': 115.2429792881012, 'perf/wait_time_ratio': 0.8427172689694786}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.38, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 123.7s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 64: {'rollout/raw_reward': 0.5625, 'rollout/total_lengths': 531.5, 'rollout/response_lengths': 506.0, 'rollout/rewards': -3.725290298461914e-09, 'rollout/truncated': 0.9375, 'rollout/rollout_log_probs': -0.31180402636528015, 'rollout/log_probs': -0.3137122392654419, 'rollout/advantages': -7.450580596923828e-09, 'rollout/returns': -7.450580596923828e-09}
+Timer actor_train start
+step 64: {'train/loss': 0.005928853754940711, 'train/pg_loss': 0.005928853754940711, 'train/entropy_loss': 0.31792730399271246, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.018637250063447613, 'train/grad_norm': 0.7684473837720636, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 64}
+Timer actor_train end (elapsed: 21.0s)
+Timer train end (elapsed: 21.6s)
+Timer train_wait start
+perf 64: {'perf/sleep_time': 19.48323702812195, 'perf/update_weights_time': 0.5091960430145264, 'perf/wake_up_time': 6.097239971160889, 'perf/data_preprocess_time': 0.004425048828125, 'perf/train_wait_time': 123.74045038223267, 'perf/log_probs_time': 0.35135698318481445, 'perf/actor_train_time': 20.957918643951416, 'perf/train_time': 21.630626916885376, 'perf/log_probs_tflops': 373.95021966324373, 'perf/actor_train_tflops': 18.807691251358488, 'perf/actor_train_tok_per_s': 405.76548389523913, 'perf/step_time': 145.37107729911804, 'perf/wait_time_ratio': 0.8512040543499735}
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.54, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.15, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.4s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.4, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 117.18, 'used_GB': 22.62, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 109.24, 'used_GB': 30.57, 'allocated_GB': 48.55, 'reserved_GB': 57.32}
+Timer update_weights end (elapsed: 0.5s)
+Timer wake_up start
+[Rank 0] Memory-Usage after wake_up model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 84.37, 'used_GB': 55.43, 'allocated_GB': 48.55, 'reserved_GB': 49.36}
+Timer wake_up end (elapsed: 6.1s)
+Timer data_preprocess start
+Timer data_preprocess end (elapsed: 0.0s)
+Timer train_wait end (elapsed: 464.5s)
+Timer train start
+Timer log_probs start
+Timer log_probs end (elapsed: 0.4s)
+rollout 65: {'rollout/raw_reward': 0.75, 'rollout/total_lengths': 536.5, 'rollout/response_lengths': 512.0, 'rollout/rewards': -1.4901161193847656e-08, 'rollout/truncated': 1.0, 'rollout/rollout_log_probs': -0.32773062586784363, 'rollout/log_probs': -0.3287990093231201, 'rollout/advantages': -2.2351741790771484e-08, 'rollout/returns': -2.2351741790771484e-08}
+Timer actor_train start
+step 65: {'train/loss': 2.2351741790771484e-08, 'train/pg_loss': 2.2351741790771484e-08, 'train/entropy_loss': 0.3244590759277344, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.017393017187714577, 'train/grad_norm': 0.8966186024027962, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/step': 65}
+Timer actor_train end (elapsed: 20.2s)
+Timer train end (elapsed: 20.9s)
+Timer train_wait start
+perf 65: {'perf/sleep_time': 19.420135974884033, 'perf/update_weights_time': 1.0527451038360596, 'perf/wake_up_time': 6.080319881439209, 'perf/data_preprocess_time': 0.004389286041259766, 'perf/train_wait_time': 464.52613735198975, 'perf/log_probs_time': 0.4150395393371582, 'perf/actor_train_time': 20.18236470222473, 'perf/train_time': 20.91606831550598, 'perf/log_probs_tflops': 319.5973923331221, 'perf/actor_train_tflops': 19.71704848926959, 'perf/actor_train_tok_per_s': 425.3218156866313, 'perf/step_time': 485.4422056674957, 'perf/wait_time_ratio': 0.9569133707961263}
+[2026-12-02 16:04:24.471576] saving checkpoint at iteration      65 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full in torch_dist format
+Storing distributed optimizer sharded state of type dp_reshardable
+  [2026-12-02 16:05:41.467061] successfully saved checkpoint from iteration      65 to /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full [ t 1/1, p 1/1 ]
+Timer sleep start
+[Rank 0] Memory-Usage before offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 85.53, 'used_GB': 54.27, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after offload model: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 133.65, 'used_GB': 6.16, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+Timer sleep end (elapsed: 19.7s)
+Timer update_weights start
+[Rank 0] Memory-Usage before update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 118.34, 'used_GB': 21.46, 'allocated_GB': 47.39, 'reserved_GB': 48.2}
+[Rank 0] Memory-Usage after update_weights: {'gpu': '0', 'total_GB': 139.8, 'free_GB': 110.4, 'used_GB': 29.41, 'allocated_GB': 48.55, 'reserved_GB': 56.16}
+Timer update_weights end (elapsed: 0.5s)

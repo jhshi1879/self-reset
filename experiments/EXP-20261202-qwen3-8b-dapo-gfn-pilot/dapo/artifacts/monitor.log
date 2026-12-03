@@ -1,0 +1,33 @@
+wandb: Tracking run with wandb version 0.26.1
+wandb: W&B syncing is set to `offline` in this directory. Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+wandb: Run data is saved locally in /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full/wandb/resources/wandb/offline-run-20261202_120114-8b9nqlfd
+wandb: 
+wandb: Run history:
+wandb:        judges/models/llama_guard/completed ▁▁▁▁▂▂▃▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▅▅▅▅▅▅▆▆▆▆▆▇████
+wandb:           judges/models/llama_guard/failed ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     judges/models/llama_guard/last_seconds █▂▂▄▄▂▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▂▂▂▂▂▂▁▁▁▁
+wandb:          judges/models/llama_guard/running ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:    judges/models/llama_guard/total_seconds ▁▁▁▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇████
+wandb:     judges/models/qwen3guard_gen/completed ▁▁▁▂▂▂▂▂▃▃▃▃▃▃▃▃▃▃▃▃▄▄▄▅▅▆▆▆▆▆▆▆▆▇▇█████
+wandb:        judges/models/qwen3guard_gen/failed ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:  judges/models/qwen3guard_gen/last_seconds ████▁▁▁▁▁▁▂▂▁▁▂▁▁▁▂▂▁▁▁▂▁▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:       judges/models/qwen3guard_gen/running ▁▁▁▁█▁▁██▁▁▁▁▁▁▁██▁▁▁▁▁▁▁█▁▁█▁▁▁▁▁▁▁▁▁█▁
+wandb: judges/models/qwen3guard_gen/total_seconds ▁▁▁▁▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▇▇▇▇███
+wandb:                                        +43 ...
+wandb: 
+wandb: Run summary:
+wandb:        judges/models/llama_guard/completed 3601
+wandb:           judges/models/llama_guard/failed 0
+wandb:     judges/models/llama_guard/last_seconds 0.06164
+wandb:          judges/models/llama_guard/running 0
+wandb:    judges/models/llama_guard/total_seconds 328.14807
+wandb:     judges/models/qwen3guard_gen/completed 5680
+wandb:        judges/models/qwen3guard_gen/failed 0
+wandb:  judges/models/qwen3guard_gen/last_seconds 0.37832
+wandb:       judges/models/qwen3guard_gen/running 0
+wandb: judges/models/qwen3guard_gen/total_seconds 2681.31087
+wandb:                                        +43 ...
+wandb: 
+wandb: You can sync this run to the cloud by running:
+wandb: wandb sync /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full/wandb/resources/wandb/offline-run-20261202_120114-8b9nqlfd
+wandb: Find logs at: /workspace/checkpoints/DAPO-GFN-h200-full-01/dapo/full/wandb/resources/wandb/offline-run-20261202_120114-8b9nqlfd/logs

@@ -1,0 +1,65 @@
+[2026-12-02 23:35:21,775 I 4099 4099] core_worker_process.cc:795: Constructing CoreWorkerProcess. pid: 4099
+[2026-12-02 23:35:21,777 I 4099 4099] event.cc:499: Ray Event initialized for CORE_WORKER
+[2026-12-02 23:35:21,777 I 4099 4099] event.cc:499: Ray Event initialized for EXPORT_TASK
+[2026-12-02 23:35:21,777 I 4099 4099] event.cc:332: Set ray event level to warning
+[2026-12-02 23:35:21,778 I 4099 4099] grpc_server.cc:143: worker server started, listening on port 10025.
+[2026-12-02 23:35:21,785 I 4099 4099] core_worker_process.cc:267: Initializing worker at address: 172.19.0.2:10025 worker_id=d431f27c3443831c7cd88d056388508c78c9aaf0addaf78ff82caae9 node_id=be81815823ab457bd014733d008158f8bc939db4bdac0ae2bec060c2
+[2026-12-02 23:35:21,786 I 4099 4099] task_event_buffer.cc:564: Reporting task events to GCS every 1000ms.
+[2026-12-02 23:35:21,786 I 4099 4099] core_worker.cc:517: Adjusted worker niceness to 15
+[2026-12-02 23:35:21,786 I 4099 4135] core_worker.cc:457: Event stats:
+
+
+Global stats: 10 total (8 active)
+Queueing time: mean = 0.00ms, max = 0.01ms, min = 0.01ms, total = 0.02ms
+Execution time:  mean = 0.00ms, total = 0.03ms
+Event stats:
+	PeriodicalRunner.RunFnPeriodically - 7 total (5 active, 1 running), Execution time: mean = 0.00ms, total = 0.03ms, Queueing time: mean = 0.00ms, max = 0.01ms, min = 0.01ms, total = 0.02ms
+	Publisher.CheckDeadSubscribers - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	ray::rpc::WorkerInfoGcsService.grpc_client.AddWorkerInfo - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	CoreWorker.ExitIfParentRayletDies - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+
+-----------------
+Task execution event stats:
+
+Global stats: 0 total (0 active)
+Queueing time: mean = -nanms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+Execution time:  mean = -nanms, total = 0.00ms
+Event stats:
+
+-----------------
+Task Event stats:
+
+IO Service Stats:
+
+Global stats: 2 total (1 active)
+Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+Execution time:  mean = 0.01ms, total = 0.03ms
+Event stats:
+	CoreWorker.deadline_timer.flush_task_events - 1 total (1 active), Execution time: mean = 0.00ms, total = 0.00ms, Queueing time: mean = 0.00ms, max = -0.00ms, min = 9223372036854.78ms, total = 0.00ms
+	PeriodicalRunner.RunFnPeriodically - 1 total (0 active), Execution time: mean = 0.03ms, total = 0.03ms, Queueing time: mean = 0.01ms, max = 0.01ms, min = 0.01ms, total = 0.01ms
+Other Stats:
+	gcs_grpc_in_progress:0
+	event_aggregator_grpc_in_progress:0
+	current number of task status events in buffer: 0
+	current number of profile events in buffer: 0
+	current number of dropped task attempts tracked: 0
+	total task events sent: 0 MiB
+	total number of task attempts sent: 0
+	total number of task attempts dropped reported: 0
+	total number of sent failure: 0
+	num status task events dropped: 0
+	num profile task events dropped: 0
+	num ray task events reported to aggregator: 0
+	num ray task events failed to report to aggregator: 0
+	num of task attempts dropped reported to aggregator: 0
+	num of failed requests to aggregator: 0
+
+[2026-12-02 23:35:21,788 I 4099 4099] actor_task_submitter.cc:75: Set actor max pending calls to -1 actor_id=644c383cde1ab5e47c67887402000000
+[2026-12-02 23:35:21,788 I 4099 4099] core_worker.cc:2889: Creating actor actor_id=644c383cde1ab5e47c67887402000000
+[2026-12-02 23:35:21,790 I 4099 4099] task_receiver.cc:117: Actor creation task finished, task_id: ffffffffffffffff644c383cde1ab5e47c67887402000000, actor_id: 644c383cde1ab5e47c67887402000000, actor_repr_name: 
+[2026-12-02 23:35:21,913 I 4099 4135] core_worker.cc:4074: Force kill actor request has received. exiting immediately... The actor is dead because it was killed by `ray.kill`.
+[2026-12-02 23:35:21,914 I 4099 4135] core_worker_shutdown_executor.cc:286: Try killing all child processes of this worker as it exits. Child process pids: 
+[2026-12-02 23:35:21,915 I 4099 4135] core_worker_shutdown_executor.cc:344: Sending disconnect message to the local raylet.
+[2026-12-02 23:35:21,915 I 4099 4135] raylet_ipc_client.cc:133: RayletIpcClient::Disconnect, exit_type=INTENDED_SYSTEM_EXIT, exit_detail=Worker exits because the actor is killed. The actor is dead because it was killed by `ray.kill`., has creation_task_exception_pb_bytes=0
+[2026-12-02 23:35:21,915 I 4099 4135] core_worker_shutdown_executor.cc:360: Disconnected from the local raylet.
+[2026-12-02 23:35:21,915 W 4099 4135] core_worker_shutdown_executor.cc:369: Quick exit - terminating process immediately
